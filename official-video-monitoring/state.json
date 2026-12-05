@@ -32162,22 +32162,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-10-16T13:00:07+00:00",
-        "completed_at_utc": "2026-11-24T11:06:21+00:00",
-        "run_id": "45380968904",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/45380968904",
+        "completed_at_utc": "2026-12-05T23:24:45+00:00",
+        "run_id": "47582230226",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/47582230226",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"Different shoes. Same American determination.\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-11-24T11:06:09+00:00",
+          "researched_at_utc": "2026-12-05T23:24:35+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
           "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
         },
-        "additional_source_search_started_at_utc": "2026-11-24T11:06:09+00:00",
+        "additional_source_search_started_at_utc": "2026-12-05T23:24:35+00:00",
         "missing_items": [
           "successful GDELT additional-source metadata search",
           "any GDELT article-metadata candidates remain unverified leads; independent source pages and candidate footage have not been opened or inspected",
@@ -32518,6 +32518,25 @@
               "candidates": [],
               "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
             }
+          },
+          {
+            "started_at_utc": "2026-12-05T23:24:35+00:00",
+            "completed_at_utc": "2026-12-05T23:24:45+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "47582230226",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/47582230226",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"Different shoes. Same American determination.\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-05T23:24:35+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
           }
         ]
       },
@@ -32570,22 +32589,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-10-16T13:00:07+00:00",
-        "completed_at_utc": "2026-11-24T11:06:33+00:00",
-        "run_id": "45380968904",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/45380968904",
+        "completed_at_utc": "2026-12-05T23:24:55+00:00",
+        "run_id": "47582230226",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/47582230226",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"Labor Day 2026: Championing the Working Class\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-11-24T11:06:21+00:00",
+          "researched_at_utc": "2026-12-05T23:24:45+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
           "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
         },
-        "additional_source_search_started_at_utc": "2026-11-24T11:06:21+00:00",
+        "additional_source_search_started_at_utc": "2026-12-05T23:24:45+00:00",
         "missing_items": [
           "successful GDELT additional-source metadata search",
           "any GDELT article-metadata candidates remain unverified leads; independent source pages and candidate footage have not been opened or inspected",
@@ -32926,6 +32945,25 @@
               "candidates": [],
               "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
             }
+          },
+          {
+            "started_at_utc": "2026-12-05T23:24:45+00:00",
+            "completed_at_utc": "2026-12-05T23:24:55+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "47582230226",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/47582230226",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"Labor Day 2026: Championing the Working Class\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-05T23:24:45+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
           }
         ]
       },
@@ -32978,22 +33016,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-10-16T13:00:07+00:00",
-        "completed_at_utc": "2026-11-24T11:06:45+00:00",
-        "run_id": "45380968904",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/45380968904",
+        "completed_at_utc": "2026-12-05T23:25:12+00:00",
+        "run_id": "47582230226",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/47582230226",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"LIVE - PLAY NOW 📲 ARCADE.GOV\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-11-24T11:06:33+00:00",
+          "researched_at_utc": "2026-12-05T23:24:55+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
-          "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+          "error": "GDELT metadata response must contain an articles list."
         },
-        "additional_source_search_started_at_utc": "2026-11-24T11:06:33+00:00",
+        "additional_source_search_started_at_utc": "2026-12-05T23:24:55+00:00",
         "missing_items": [
           "successful GDELT additional-source metadata search",
           "any GDELT article-metadata candidates remain unverified leads; independent source pages and candidate footage have not been opened or inspected",
@@ -33334,6 +33372,25 @@
               "candidates": [],
               "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
             }
+          },
+          {
+            "started_at_utc": "2026-12-05T23:24:55+00:00",
+            "completed_at_utc": "2026-12-05T23:25:12+00:00",
+            "status": "failed",
+            "error": "GDELT metadata response must contain an articles list.",
+            "run_id": "47582230226",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/47582230226",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"LIVE - PLAY NOW 📲 ARCADE.GOV\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-05T23:24:55+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT metadata response must contain an articles list."
+            }
           }
         ]
       },
@@ -33386,22 +33443,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-10-16T13:00:08+00:00",
-        "completed_at_utc": "2026-11-24T11:06:57+00:00",
-        "run_id": "45380968904",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/45380968904",
+        "completed_at_utc": "2026-12-05T23:25:24+00:00",
+        "run_id": "47582230226",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/47582230226",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"President Trump Participates in a Rose Garden Dinner\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-11-24T11:06:45+00:00",
+          "researched_at_utc": "2026-12-05T23:25:12+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
           "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
         },
-        "additional_source_search_started_at_utc": "2026-11-24T11:06:45+00:00",
+        "additional_source_search_started_at_utc": "2026-12-05T23:25:12+00:00",
         "missing_items": [
           "successful GDELT additional-source metadata search",
           "any GDELT article-metadata candidates remain unverified leads; independent source pages and candidate footage have not been opened or inspected",
@@ -33737,6 +33794,25 @@
               "query": "\"President Trump Participates in a Rose Garden Dinner\"",
               "timespan": "1w",
               "researched_at_utc": "2026-11-24T11:06:45+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
+          },
+          {
+            "started_at_utc": "2026-12-05T23:25:12+00:00",
+            "completed_at_utc": "2026-12-05T23:25:24+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "47582230226",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/47582230226",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump Participates in a Rose Garden Dinner\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-05T23:25:12+00:00",
               "research_scope": "GDELT article metadata search only",
               "candidate_count": 0,
               "candidates": [],
@@ -50755,22 +50831,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-11-24T21:08:49+00:00",
-        "completed_at_utc": "2026-11-24T21:09:01+00:00",
-        "run_id": "45488038300",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/45488038300",
+        "completed_at_utc": "2026-12-05T23:25:36+00:00",
+        "run_id": "47582230226",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/47582230226",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"President Trump and the First Lady Host the 2026 Thanksgiving Turkey Pardoning\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-11-24T21:08:49+00:00",
+          "researched_at_utc": "2026-12-05T23:25:24+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
           "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
         },
-        "additional_source_search_started_at_utc": "2026-11-24T21:08:49+00:00",
+        "additional_source_search_started_at_utc": "2026-12-05T23:25:24+00:00",
         "additional_source_search_attempts": [
           {
             "started_at_utc": "2026-11-24T21:08:49+00:00",
@@ -50785,6 +50861,25 @@
               "query": "\"President Trump and the First Lady Host the 2026 Thanksgiving Turkey Pardoning\"",
               "timespan": "1w",
               "researched_at_utc": "2026-11-24T21:08:49+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
+          },
+          {
+            "started_at_utc": "2026-12-05T23:25:24+00:00",
+            "completed_at_utc": "2026-12-05T23:25:36+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "47582230226",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/47582230226",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump and the First Lady Host the 2026 Thanksgiving Turkey Pardoning\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-05T23:25:24+00:00",
               "research_scope": "GDELT article metadata search only",
               "candidate_count": 0,
               "candidates": [],
@@ -52698,13 +52793,117 @@
         "reuse_rights_status": "unknown_not_inferred",
         "publication_status": "not_published"
       }
+    },
+    "DEXEQxsBTcI": {
+      "video_id": "DEXEQxsBTcI",
+      "title": "TSMC Groundbreaking",
+      "publisher": "The White House",
+      "official_video_url": "https://www.youtube.com/watch?v=DEXEQxsBTcI",
+      "official_channel_url": "https://www.youtube.com/@WhiteHouse/videos",
+      "published_timestamp_unix": null,
+      "upload_date_metadata": null,
+      "duration_seconds": 34,
+      "metadata_discovery": {
+        "started_status": "metadata_discovery_started",
+        "status": "metadata_discovery_completed",
+        "started_at_utc": "2026-12-05T23:24:23+00:00",
+        "completed_at_utc": "2026-12-05T23:24:25+00:00",
+        "source_url": "https://www.youtube.com/@WhiteHouse/videos",
+        "run_id": "47582230226",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/47582230226"
+      },
+      "official_source_page_research": {
+        "status": "completed",
+        "requested_url": "https://www.youtube.com/watch?v=DEXEQxsBTcI",
+        "final_url": "https://www.youtube.com/watch?v=DEXEQxsBTcI",
+        "http_status": 200,
+        "researched_at_utc": "2026-12-05T23:24:25+00:00",
+        "research_scope": "official watch-page HTML metadata only",
+        "page_title": null,
+        "page_description": null,
+        "canonical_url": "undefined"
+      },
+      "event_source_research": {
+        "status": "completed_with_search_failure",
+        "started_at_utc": "2026-12-05T23:24:25+00:00",
+        "completed_at_utc": "2026-12-05T23:24:35+00:00",
+        "run_id": "47582230226",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/47582230226",
+        "official_page_research_status": "completed",
+        "additional_source_search": {
+          "status": "failed",
+          "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+          "query": "\"TSMC Groundbreaking\"",
+          "timespan": "1w",
+          "researched_at_utc": "2026-12-05T23:24:26+00:00",
+          "research_scope": "GDELT article metadata search only",
+          "candidate_count": 0,
+          "candidates": [],
+          "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+        },
+        "additional_source_search_started_at_utc": "2026-12-05T23:24:26+00:00",
+        "additional_source_search_attempts": [
+          {
+            "started_at_utc": "2026-12-05T23:24:26+00:00",
+            "completed_at_utc": "2026-12-05T23:24:35+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "47582230226",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/47582230226",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"TSMC Groundbreaking\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-05T23:24:26+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
+          }
+        ],
+        "missing_items": [
+          "successful GDELT additional-source metadata search",
+          "any GDELT article-metadata candidates remain unverified leads; independent source pages and candidate footage have not been opened or inspected",
+          "event date, local time/timezone, location, event type, and participants remain unverified; upload timestamps are not event time",
+          "no configured source provides source-specific reuse-rights evidence; rights have not been established or reviewed"
+        ],
+        "event_identity_status": "unassigned_event_lead",
+        "event_identity_evidence_gaps": [
+          "event date",
+          "local event time and timezone or stated day-level precision",
+          "location",
+          "event type/title confirmation",
+          "participant confirmation"
+        ],
+        "reuse_rights_research_status": "not_attempted_no_configured_evidence_source",
+        "reuse_rights_research_blocker": "No configured source provides source-specific reuse-rights evidence; public availability and GDELT article metadata do not establish rights.",
+        "reuse_rights_evidence_urls": []
+      },
+      "media_review_gate": {
+        "status": "not_started_blocked_waiting_for_authorization_and_rights",
+        "blocked_at_utc": "2026-12-05T23:24:25+00:00",
+        "run_id": "47582230226",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/47582230226",
+        "missing_items": [
+          "explicit processing authorization naming video ID DEXEQxsBTcI",
+          "source-specific reuse-rights evidence and confirmation; the polling request does not grant reuse rights",
+          "verified event identity and same-event/source match",
+          "direct frame/audio inspection on an authorized GitHub-hosted runner"
+        ],
+        "media_inspection_status": "blocked_not_attempted",
+        "authorization_status": "not_provided_for_this_video",
+        "reuse_rights_status": "unknown_not_inferred",
+        "publication_status": "not_published"
+      }
     }
   },
   "last_run": {
-    "run_id": "47547644184",
-    "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/47547644184",
-    "started_at_utc": "2026-12-05T17:24:30+00:00",
-    "completed_at_utc": "2026-12-05T17:25:37+00:00",
+    "run_id": "47582230226",
+    "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/47582230226",
+    "started_at_utc": "2026-12-05T23:24:23+00:00",
+    "completed_at_utc": "2026-12-05T23:25:36+00:00",
     "status": "success"
   }
 }
