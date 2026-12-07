@@ -36432,22 +36432,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-10-16T13:00:33+00:00",
-        "completed_at_utc": "2026-11-25T23:16:06+00:00",
-        "run_id": "45719900659",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/45719900659",
+        "completed_at_utc": "2026-12-07T12:19:11+00:00",
+        "run_id": "47818751628",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/47818751628",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"President Trump Delivers Remarks, Aug. 19, 2026\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-11-25T23:15:54+00:00",
+          "researched_at_utc": "2026-12-07T12:18:55+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
-          "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+          "error": "GDELT metadata response must contain an articles list."
         },
-        "additional_source_search_started_at_utc": "2026-11-25T23:15:54+00:00",
+        "additional_source_search_started_at_utc": "2026-12-07T12:18:55+00:00",
         "missing_items": [
           "successful GDELT additional-source metadata search",
           "any GDELT article-metadata candidates remain unverified leads; independent source pages and candidate footage have not been opened or inspected",
@@ -36788,6 +36788,25 @@
               "candidates": [],
               "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
             }
+          },
+          {
+            "started_at_utc": "2026-12-07T12:18:55+00:00",
+            "completed_at_utc": "2026-12-07T12:19:11+00:00",
+            "status": "failed",
+            "error": "GDELT metadata response must contain an articles list.",
+            "run_id": "47818751628",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/47818751628",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump Delivers Remarks, Aug. 19, 2026\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-07T12:18:55+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT metadata response must contain an articles list."
+            }
           }
         ]
       },
@@ -36840,22 +36859,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-10-16T13:00:39+00:00",
-        "completed_at_utc": "2026-11-25T23:16:38+00:00",
-        "run_id": "45719900659",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/45719900659",
+        "completed_at_utc": "2026-12-07T12:19:35+00:00",
+        "run_id": "47818751628",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/47818751628",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"President Trump Welcomes Hero Lifeguard Ryder Williams to the Oval Office\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-11-25T23:16:27+00:00",
+          "researched_at_utc": "2026-12-07T12:19:24+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
           "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
         },
-        "additional_source_search_started_at_utc": "2026-11-25T23:16:27+00:00",
+        "additional_source_search_started_at_utc": "2026-12-07T12:19:24+00:00",
         "missing_items": [
           "successful GDELT additional-source metadata search",
           "any GDELT article-metadata candidates remain unverified leads; independent source pages and candidate footage have not been opened or inspected",
@@ -37196,6 +37215,25 @@
               "candidates": [],
               "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
             }
+          },
+          {
+            "started_at_utc": "2026-12-07T12:19:24+00:00",
+            "completed_at_utc": "2026-12-07T12:19:35+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "47818751628",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/47818751628",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump Welcomes Hero Lifeguard Ryder Williams to the Oval Office\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-07T12:19:24+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
           }
         ]
       },
@@ -37248,22 +37286,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-10-16T13:00:39+00:00",
-        "completed_at_utc": "2026-11-25T23:16:27+00:00",
-        "run_id": "45719900659",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/45719900659",
+        "completed_at_utc": "2026-12-07T12:19:24+00:00",
+        "run_id": "47818751628",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/47818751628",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"President Trump Greets Lifeguard Ryder Williams\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-11-25T23:16:06+00:00",
+          "researched_at_utc": "2026-12-07T12:19:11+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
-          "error": "GDELT metadata response must contain an articles list."
+          "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
         },
-        "additional_source_search_started_at_utc": "2026-11-25T23:16:06+00:00",
+        "additional_source_search_started_at_utc": "2026-12-07T12:19:11+00:00",
         "missing_items": [
           "successful GDELT additional-source metadata search",
           "any GDELT article-metadata candidates remain unverified leads; independent source pages and candidate footage have not been opened or inspected",
@@ -37603,6 +37641,25 @@
               "candidate_count": 0,
               "candidates": [],
               "error": "GDELT metadata response must contain an articles list."
+            }
+          },
+          {
+            "started_at_utc": "2026-12-07T12:19:11+00:00",
+            "completed_at_utc": "2026-12-07T12:19:24+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "47818751628",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/47818751628",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump Greets Lifeguard Ryder Williams\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-07T12:19:11+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
             }
           }
         ]
@@ -50520,22 +50577,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-11-17T19:49:51+00:00",
-        "completed_at_utc": "2026-11-25T23:16:49+00:00",
-        "run_id": "45719900659",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/45719900659",
+        "completed_at_utc": "2026-12-07T12:19:47+00:00",
+        "run_id": "47818751628",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/47818751628",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"President Trump Participates in a U.S. - ASEAN Photo Opportunity\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-11-25T23:16:38+00:00",
+          "researched_at_utc": "2026-12-07T12:19:35+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
           "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
         },
-        "additional_source_search_started_at_utc": "2026-11-25T23:16:38+00:00",
+        "additional_source_search_started_at_utc": "2026-12-07T12:19:35+00:00",
         "additional_source_search_attempts": [
           {
             "started_at_utc": "2026-11-17T19:49:52+00:00",
@@ -50569,6 +50626,25 @@
               "query": "\"President Trump Participates in a U.S. - ASEAN Photo Opportunity\"",
               "timespan": "1w",
               "researched_at_utc": "2026-11-25T23:16:38+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
+          },
+          {
+            "started_at_utc": "2026-12-07T12:19:35+00:00",
+            "completed_at_utc": "2026-12-07T12:19:47+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "47818751628",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/47818751628",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump Participates in a U.S. - ASEAN Photo Opportunity\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-07T12:19:35+00:00",
               "research_scope": "GDELT article metadata search only",
               "candidate_count": 0,
               "candidates": [],
@@ -51750,22 +51826,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-11-26T05:11:28+00:00",
-        "completed_at_utc": "2026-11-26T05:11:41+00:00",
-        "run_id": "45759924785",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/45759924785",
+        "completed_at_utc": "2026-12-07T12:19:59+00:00",
+        "run_id": "47818751628",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/47818751628",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"President Trump Awards Rudy Giuliani the Medal of Freedom\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-11-26T05:11:29+00:00",
+          "researched_at_utc": "2026-12-07T12:19:47+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
           "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
         },
-        "additional_source_search_started_at_utc": "2026-11-26T05:11:29+00:00",
+        "additional_source_search_started_at_utc": "2026-12-07T12:19:47+00:00",
         "additional_source_search_attempts": [
           {
             "started_at_utc": "2026-11-26T05:11:29+00:00",
@@ -51780,6 +51856,25 @@
               "query": "\"President Trump Awards Rudy Giuliani the Medal of Freedom\"",
               "timespan": "1w",
               "researched_at_utc": "2026-11-26T05:11:29+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
+          },
+          {
+            "started_at_utc": "2026-12-07T12:19:47+00:00",
+            "completed_at_utc": "2026-12-07T12:19:59+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "47818751628",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/47818751628",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump Awards Rudy Giuliani the Medal of Freedom\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-07T12:19:47+00:00",
               "research_scope": "GDELT article metadata search only",
               "candidate_count": 0,
               "candidates": [],
@@ -53488,10 +53583,10 @@
     }
   },
   "last_run": {
-    "run_id": "47738201304",
-    "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/47738201304",
-    "started_at_utc": "2026-12-07T02:50:01+00:00",
-    "completed_at_utc": "2026-12-07T02:51:16+00:00",
+    "run_id": "47818751628",
+    "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/47818751628",
+    "started_at_utc": "2026-12-07T12:18:54+00:00",
+    "completed_at_utc": "2026-12-07T12:19:59+00:00",
     "status": "success"
   }
 }
