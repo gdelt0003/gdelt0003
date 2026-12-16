@@ -14589,22 +14589,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-10-16T12:58:57+00:00",
-        "completed_at_utc": "2026-11-30T02:15:00+00:00",
-        "run_id": "46339588826",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/46339588826",
+        "completed_at_utc": "2026-12-16T03:07:51+00:00",
+        "run_id": "49707212152",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49707212152",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"President Trump Attends the 2026 Presidents Cup in Medinah, Illinois: Postcard Edition\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-11-30T02:14:48+00:00",
+          "researched_at_utc": "2026-12-16T03:07:39+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
-          "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+          "error": "GDELT article metadata request failed: Expecting value: line 1 column 1 (char 0)"
         },
-        "additional_source_search_started_at_utc": "2026-11-30T02:14:48+00:00",
+        "additional_source_search_started_at_utc": "2026-12-16T03:07:39+00:00",
         "missing_items": [
           "successful GDELT additional-source metadata search",
           "any GDELT article-metadata candidates remain unverified leads; independent source pages and candidate footage have not been opened or inspected",
@@ -14963,6 +14963,25 @@
               "candidate_count": 0,
               "candidates": [],
               "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
+          },
+          {
+            "started_at_utc": "2026-12-16T03:07:39+00:00",
+            "completed_at_utc": "2026-12-16T03:07:51+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: Expecting value: line 1 column 1 (char 0)",
+            "run_id": "49707212152",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49707212152",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump Attends the 2026 Presidents Cup in Medinah, Illinois: Postcard Edition\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-16T03:07:39+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: Expecting value: line 1 column 1 (char 0)"
             }
           }
         ]
@@ -15462,22 +15481,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-10-16T12:58:57+00:00",
-        "completed_at_utc": "2026-11-30T02:15:12+00:00",
-        "run_id": "46339588826",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/46339588826",
+        "completed_at_utc": "2026-12-16T03:08:03+00:00",
+        "run_id": "49707212152",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49707212152",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"China State Visit at the White House\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-11-30T02:15:00+00:00",
+          "researched_at_utc": "2026-12-16T03:07:51+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
           "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
         },
-        "additional_source_search_started_at_utc": "2026-11-30T02:15:00+00:00",
+        "additional_source_search_started_at_utc": "2026-12-16T03:07:51+00:00",
         "missing_items": [
           "successful GDELT additional-source metadata search",
           "any GDELT article-metadata candidates remain unverified leads; independent source pages and candidate footage have not been opened or inspected",
@@ -15837,6 +15856,25 @@
               "candidates": [],
               "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
             }
+          },
+          {
+            "started_at_utc": "2026-12-16T03:07:51+00:00",
+            "completed_at_utc": "2026-12-16T03:08:03+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "49707212152",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49707212152",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"China State Visit at the White House\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-16T03:07:51+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
           }
         ]
       },
@@ -15889,22 +15927,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-10-16T12:58:57+00:00",
-        "completed_at_utc": "2026-11-30T02:15:26+00:00",
-        "run_id": "46339588826",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/46339588826",
+        "completed_at_utc": "2026-12-16T03:08:22+00:00",
+        "run_id": "49707212152",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49707212152",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"President Trump Gaggles with Press at Joint Base Andrews, Sep. 27, 2026\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-11-30T02:15:12+00:00",
+          "researched_at_utc": "2026-12-16T03:08:03+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
-          "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+          "error": "GDELT metadata response must contain an articles list."
         },
-        "additional_source_search_started_at_utc": "2026-11-30T02:15:12+00:00",
+        "additional_source_search_started_at_utc": "2026-12-16T03:08:03+00:00",
         "missing_items": [
           "successful GDELT additional-source metadata search",
           "any GDELT article-metadata candidates remain unverified leads; independent source pages and candidate footage have not been opened or inspected",
@@ -16264,6 +16302,25 @@
               "candidates": [],
               "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
             }
+          },
+          {
+            "started_at_utc": "2026-12-16T03:08:03+00:00",
+            "completed_at_utc": "2026-12-16T03:08:22+00:00",
+            "status": "failed",
+            "error": "GDELT metadata response must contain an articles list.",
+            "run_id": "49707212152",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49707212152",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump Gaggles with Press at Joint Base Andrews, Sep. 27, 2026\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-16T03:08:03+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT metadata response must contain an articles list."
+            }
           }
         ]
       },
@@ -16316,22 +16373,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-10-16T12:58:58+00:00",
-        "completed_at_utc": "2026-11-30T02:15:39+00:00",
-        "run_id": "46339588826",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/46339588826",
+        "completed_at_utc": "2026-12-16T03:08:33+00:00",
+        "run_id": "49707212152",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49707212152",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"President Trump Gaggles with Press Upon Arrival at Chicago, IL, Sep. 27, 2026\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-11-30T02:15:26+00:00",
+          "researched_at_utc": "2026-12-16T03:08:22+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
           "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
         },
-        "additional_source_search_started_at_utc": "2026-11-30T02:15:26+00:00",
+        "additional_source_search_started_at_utc": "2026-12-16T03:08:22+00:00",
         "missing_items": [
           "successful GDELT additional-source metadata search",
           "any GDELT article-metadata candidates remain unverified leads; independent source pages and candidate footage have not been opened or inspected",
@@ -16686,6 +16743,25 @@
               "query": "\"President Trump Gaggles with Press Upon Arrival at Chicago, IL, Sep. 27, 2026\"",
               "timespan": "1w",
               "researched_at_utc": "2026-11-30T02:15:26+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
+          },
+          {
+            "started_at_utc": "2026-12-16T03:08:22+00:00",
+            "completed_at_utc": "2026-12-16T03:08:33+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "49707212152",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49707212152",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump Gaggles with Press Upon Arrival at Chicago, IL, Sep. 27, 2026\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-16T03:08:22+00:00",
               "research_scope": "GDELT article metadata search only",
               "candidate_count": 0,
               "candidates": [],
@@ -46305,22 +46381,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-10-27T14:04:58+00:00",
-        "completed_at_utc": "2026-11-30T11:51:13+00:00",
-        "run_id": "46413013554",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/46413013554",
+        "completed_at_utc": "2026-12-16T03:08:44+00:00",
+        "run_id": "49707212152",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49707212152",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"President Trump Gaggles with Press Upon Arrival at Joint Base Andrews, Oct. 26, 2026\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-11-30T11:50:59+00:00",
+          "researched_at_utc": "2026-12-16T03:08:33+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
           "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
         },
-        "additional_source_search_started_at_utc": "2026-11-30T11:50:59+00:00",
+        "additional_source_search_started_at_utc": "2026-12-16T03:08:33+00:00",
         "additional_source_search_attempts": [
           {
             "started_at_utc": "2026-10-27T14:04:58+00:00",
@@ -46430,6 +46506,25 @@
               "query": "\"President Trump Gaggles with Press Upon Arrival at Joint Base Andrews, Oct. 26, 2026\"",
               "timespan": "1w",
               "researched_at_utc": "2026-11-30T11:50:59+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
+          },
+          {
+            "started_at_utc": "2026-12-16T03:08:33+00:00",
+            "completed_at_utc": "2026-12-16T03:08:44+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "49707212152",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49707212152",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump Gaggles with Press Upon Arrival at Joint Base Andrews, Oct. 26, 2026\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-16T03:08:33+00:00",
               "research_scope": "GDELT article metadata search only",
               "candidate_count": 0,
               "candidates": [],
@@ -56476,13 +56571,533 @@
         "reuse_rights_status": "unknown_not_inferred",
         "publication_status": "not_published"
       }
+    },
+    "Yb9OYc7eWts": {
+      "video_id": "Yb9OYc7eWts",
+      "title": "President Trump Greets the President of the People's Republic of China",
+      "publisher": "The White House",
+      "official_video_url": "https://www.youtube.com/watch?v=Yb9OYc7eWts",
+      "official_channel_url": "https://www.youtube.com/@WhiteHouse/videos",
+      "published_timestamp_unix": null,
+      "upload_date_metadata": null,
+      "duration_seconds": 51,
+      "metadata_discovery": {
+        "started_status": "metadata_discovery_started",
+        "status": "metadata_discovery_completed",
+        "started_at_utc": "2026-12-16T03:06:59+00:00",
+        "completed_at_utc": "2026-12-16T03:07:01+00:00",
+        "source_url": "https://www.youtube.com/@WhiteHouse/videos",
+        "run_id": "49707212152",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49707212152"
+      },
+      "official_source_page_research": {
+        "status": "completed",
+        "requested_url": "https://www.youtube.com/watch?v=Yb9OYc7eWts",
+        "final_url": "https://www.youtube.com/watch?v=Yb9OYc7eWts",
+        "http_status": 200,
+        "researched_at_utc": "2026-12-16T03:07:01+00:00",
+        "research_scope": "official watch-page HTML metadata only",
+        "page_title": null,
+        "page_description": null,
+        "canonical_url": "undefined"
+      },
+      "event_source_research": {
+        "status": "completed_with_search_failure",
+        "started_at_utc": "2026-12-16T03:07:01+00:00",
+        "completed_at_utc": "2026-12-16T03:07:26+00:00",
+        "run_id": "49707212152",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49707212152",
+        "official_page_research_status": "completed",
+        "additional_source_search": {
+          "status": "failed",
+          "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+          "query": "\"President Trump Greets the President of the People's Republic of China\"",
+          "timespan": "1w",
+          "researched_at_utc": "2026-12-16T03:07:01+00:00",
+          "research_scope": "GDELT article metadata search only",
+          "candidate_count": 0,
+          "candidates": [],
+          "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+        },
+        "additional_source_search_started_at_utc": "2026-12-16T03:07:01+00:00",
+        "additional_source_search_attempts": [
+          {
+            "started_at_utc": "2026-12-16T03:07:01+00:00",
+            "completed_at_utc": "2026-12-16T03:07:26+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "49707212152",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49707212152",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump Greets the President of the People's Republic of China\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-16T03:07:01+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
+          }
+        ],
+        "missing_items": [
+          "successful GDELT additional-source metadata search",
+          "any GDELT article-metadata candidates remain unverified leads; independent source pages and candidate footage have not been opened or inspected",
+          "event date, local time/timezone, location, event type, and participants remain unverified; upload timestamps are not event time",
+          "no configured source provides source-specific reuse-rights evidence; rights have not been established or reviewed"
+        ],
+        "event_identity_status": "unassigned_event_lead",
+        "event_identity_evidence_gaps": [
+          "event date",
+          "local event time and timezone or stated day-level precision",
+          "location",
+          "event type/title confirmation",
+          "participant confirmation"
+        ],
+        "reuse_rights_research_status": "not_attempted_no_configured_evidence_source",
+        "reuse_rights_research_blocker": "No configured source provides source-specific reuse-rights evidence; public availability and GDELT article metadata do not establish rights.",
+        "reuse_rights_evidence_urls": []
+      },
+      "media_review_gate": {
+        "status": "not_started_blocked_waiting_for_authorization_and_rights",
+        "blocked_at_utc": "2026-12-16T03:07:01+00:00",
+        "run_id": "49707212152",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49707212152",
+        "missing_items": [
+          "explicit processing authorization naming video ID Yb9OYc7eWts",
+          "source-specific reuse-rights evidence and confirmation; the polling request does not grant reuse rights",
+          "verified event identity and same-event/source match",
+          "direct frame/audio inspection on an authorized GitHub-hosted runner"
+        ],
+        "media_inspection_status": "blocked_not_attempted",
+        "authorization_status": "not_provided_for_this_video",
+        "reuse_rights_status": "unknown_not_inferred",
+        "publication_status": "not_published"
+      }
+    },
+    "-lnvA9jq__0": {
+      "video_id": "-lnvA9jq__0",
+      "title": "President Trump Signs Trade Deals With Vietnam and India",
+      "publisher": "The White House",
+      "official_video_url": "https://www.youtube.com/watch?v=-lnvA9jq__0",
+      "official_channel_url": "https://www.youtube.com/@WhiteHouse/videos",
+      "published_timestamp_unix": null,
+      "upload_date_metadata": null,
+      "duration_seconds": 34,
+      "metadata_discovery": {
+        "started_status": "metadata_discovery_started",
+        "status": "metadata_discovery_completed",
+        "started_at_utc": "2026-12-16T03:06:59+00:00",
+        "completed_at_utc": "2026-12-16T03:07:01+00:00",
+        "source_url": "https://www.youtube.com/@WhiteHouse/videos",
+        "run_id": "49707212152",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49707212152"
+      },
+      "official_source_page_research": {
+        "status": "completed",
+        "requested_url": "https://www.youtube.com/watch?v=-lnvA9jq__0",
+        "final_url": "https://www.youtube.com/watch?v=-lnvA9jq__0",
+        "http_status": 200,
+        "researched_at_utc": "2026-12-16T03:07:01+00:00",
+        "research_scope": "official watch-page HTML metadata only",
+        "page_title": null,
+        "page_description": null,
+        "canonical_url": "undefined"
+      },
+      "event_source_research": {
+        "status": "completed_with_search_failure",
+        "started_at_utc": "2026-12-16T03:07:01+00:00",
+        "completed_at_utc": "2026-12-16T03:07:14+00:00",
+        "run_id": "49707212152",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49707212152",
+        "official_page_research_status": "completed",
+        "additional_source_search": {
+          "status": "failed",
+          "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+          "query": "\"President Trump Signs Trade Deals With Vietnam and India\"",
+          "timespan": "1w",
+          "researched_at_utc": "2026-12-16T03:07:01+00:00",
+          "research_scope": "GDELT article metadata search only",
+          "candidate_count": 0,
+          "candidates": [],
+          "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+        },
+        "additional_source_search_started_at_utc": "2026-12-16T03:07:01+00:00",
+        "additional_source_search_attempts": [
+          {
+            "started_at_utc": "2026-12-16T03:07:01+00:00",
+            "completed_at_utc": "2026-12-16T03:07:14+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "49707212152",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49707212152",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump Signs Trade Deals With Vietnam and India\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-16T03:07:01+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
+          }
+        ],
+        "missing_items": [
+          "successful GDELT additional-source metadata search",
+          "any GDELT article-metadata candidates remain unverified leads; independent source pages and candidate footage have not been opened or inspected",
+          "event date, local time/timezone, location, event type, and participants remain unverified; upload timestamps are not event time",
+          "no configured source provides source-specific reuse-rights evidence; rights have not been established or reviewed"
+        ],
+        "event_identity_status": "unassigned_event_lead",
+        "event_identity_evidence_gaps": [
+          "event date",
+          "local event time and timezone or stated day-level precision",
+          "location",
+          "event type/title confirmation",
+          "participant confirmation"
+        ],
+        "reuse_rights_research_status": "not_attempted_no_configured_evidence_source",
+        "reuse_rights_research_blocker": "No configured source provides source-specific reuse-rights evidence; public availability and GDELT article metadata do not establish rights.",
+        "reuse_rights_evidence_urls": []
+      },
+      "media_review_gate": {
+        "status": "not_started_blocked_waiting_for_authorization_and_rights",
+        "blocked_at_utc": "2026-12-16T03:07:01+00:00",
+        "run_id": "49707212152",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49707212152",
+        "missing_items": [
+          "explicit processing authorization naming video ID -lnvA9jq__0",
+          "source-specific reuse-rights evidence and confirmation; the polling request does not grant reuse rights",
+          "verified event identity and same-event/source match",
+          "direct frame/audio inspection on an authorized GitHub-hosted runner"
+        ],
+        "media_inspection_status": "blocked_not_attempted",
+        "authorization_status": "not_provided_for_this_video",
+        "reuse_rights_status": "unknown_not_inferred",
+        "publication_status": "not_published"
+      }
+    },
+    "5xeUL-6lu-g": {
+      "video_id": "5xeUL-6lu-g",
+      "title": "President Trump Gaggles with Press During the 2026 G20 Summit",
+      "publisher": "The White House",
+      "official_video_url": "https://www.youtube.com/watch?v=5xeUL-6lu-g",
+      "official_channel_url": "https://www.youtube.com/@WhiteHouse/videos",
+      "published_timestamp_unix": null,
+      "upload_date_metadata": null,
+      "duration_seconds": 219,
+      "metadata_discovery": {
+        "started_status": "metadata_discovery_started",
+        "status": "metadata_discovery_completed",
+        "started_at_utc": "2026-12-16T03:06:59+00:00",
+        "completed_at_utc": "2026-12-16T03:07:01+00:00",
+        "source_url": "https://www.youtube.com/@WhiteHouse/videos",
+        "run_id": "49707212152",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49707212152"
+      },
+      "official_source_page_research": {
+        "status": "completed",
+        "requested_url": "https://www.youtube.com/watch?v=5xeUL-6lu-g",
+        "final_url": "https://www.youtube.com/watch?v=5xeUL-6lu-g",
+        "http_status": 200,
+        "researched_at_utc": "2026-12-16T03:07:01+00:00",
+        "research_scope": "official watch-page HTML metadata only",
+        "page_title": null,
+        "page_description": null,
+        "canonical_url": "undefined"
+      },
+      "event_source_research": {
+        "status": "completed_with_search_failure",
+        "started_at_utc": "2026-12-16T03:07:01+00:00",
+        "completed_at_utc": "2026-12-16T03:07:14+00:00",
+        "run_id": "49707212152",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49707212152",
+        "official_page_research_status": "completed",
+        "additional_source_search": {
+          "status": "failed",
+          "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+          "query": "\"President Trump Gaggles with Press During the 2026 G20 Summit\"",
+          "timespan": "1w",
+          "researched_at_utc": "2026-12-16T03:07:01+00:00",
+          "research_scope": "GDELT article metadata search only",
+          "candidate_count": 0,
+          "candidates": [],
+          "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+        },
+        "additional_source_search_started_at_utc": "2026-12-16T03:07:01+00:00",
+        "additional_source_search_attempts": [
+          {
+            "started_at_utc": "2026-12-16T03:07:01+00:00",
+            "completed_at_utc": "2026-12-16T03:07:14+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "49707212152",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49707212152",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump Gaggles with Press During the 2026 G20 Summit\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-16T03:07:01+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
+          }
+        ],
+        "missing_items": [
+          "successful GDELT additional-source metadata search",
+          "any GDELT article-metadata candidates remain unverified leads; independent source pages and candidate footage have not been opened or inspected",
+          "event date, local time/timezone, location, event type, and participants remain unverified; upload timestamps are not event time",
+          "no configured source provides source-specific reuse-rights evidence; rights have not been established or reviewed"
+        ],
+        "event_identity_status": "unassigned_event_lead",
+        "event_identity_evidence_gaps": [
+          "event date",
+          "local event time and timezone or stated day-level precision",
+          "location",
+          "event type/title confirmation",
+          "participant confirmation"
+        ],
+        "reuse_rights_research_status": "not_attempted_no_configured_evidence_source",
+        "reuse_rights_research_blocker": "No configured source provides source-specific reuse-rights evidence; public availability and GDELT article metadata do not establish rights.",
+        "reuse_rights_evidence_urls": []
+      },
+      "media_review_gate": {
+        "status": "not_started_blocked_waiting_for_authorization_and_rights",
+        "blocked_at_utc": "2026-12-16T03:07:01+00:00",
+        "run_id": "49707212152",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49707212152",
+        "missing_items": [
+          "explicit processing authorization naming video ID 5xeUL-6lu-g",
+          "source-specific reuse-rights evidence and confirmation; the polling request does not grant reuse rights",
+          "verified event identity and same-event/source match",
+          "direct frame/audio inspection on an authorized GitHub-hosted runner"
+        ],
+        "media_inspection_status": "blocked_not_attempted",
+        "authorization_status": "not_provided_for_this_video",
+        "reuse_rights_status": "unknown_not_inferred",
+        "publication_status": "not_published"
+      }
+    },
+    "Bx9iNKSgokk": {
+      "video_id": "Bx9iNKSgokk",
+      "title": "President Trump and the First Lady Participate in a G20 Leaders and Spouses Family Photo",
+      "publisher": "The White House",
+      "official_video_url": "https://www.youtube.com/watch?v=Bx9iNKSgokk",
+      "official_channel_url": "https://www.youtube.com/@WhiteHouse/videos",
+      "published_timestamp_unix": null,
+      "upload_date_metadata": null,
+      "duration_seconds": 79,
+      "metadata_discovery": {
+        "started_status": "metadata_discovery_started",
+        "status": "metadata_discovery_completed",
+        "started_at_utc": "2026-12-16T03:06:59+00:00",
+        "completed_at_utc": "2026-12-16T03:07:01+00:00",
+        "source_url": "https://www.youtube.com/@WhiteHouse/videos",
+        "run_id": "49707212152",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49707212152"
+      },
+      "official_source_page_research": {
+        "status": "completed",
+        "requested_url": "https://www.youtube.com/watch?v=Bx9iNKSgokk",
+        "final_url": "https://www.youtube.com/watch?v=Bx9iNKSgokk",
+        "http_status": 200,
+        "researched_at_utc": "2026-12-16T03:07:01+00:00",
+        "research_scope": "official watch-page HTML metadata only",
+        "page_title": null,
+        "page_description": null,
+        "canonical_url": "undefined"
+      },
+      "event_source_research": {
+        "status": "completed_with_search_failure",
+        "started_at_utc": "2026-12-16T03:07:01+00:00",
+        "completed_at_utc": "2026-12-16T03:07:39+00:00",
+        "run_id": "49707212152",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49707212152",
+        "official_page_research_status": "completed",
+        "additional_source_search": {
+          "status": "failed",
+          "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+          "query": "\"President Trump and the First Lady Participate in a G20 Leaders and Spouses Family Photo\"",
+          "timespan": "1w",
+          "researched_at_utc": "2026-12-16T03:07:01+00:00",
+          "research_scope": "GDELT article metadata search only",
+          "candidate_count": 0,
+          "candidates": [],
+          "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+        },
+        "additional_source_search_started_at_utc": "2026-12-16T03:07:01+00:00",
+        "additional_source_search_attempts": [
+          {
+            "started_at_utc": "2026-12-16T03:07:01+00:00",
+            "completed_at_utc": "2026-12-16T03:07:39+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "49707212152",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49707212152",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump and the First Lady Participate in a G20 Leaders and Spouses Family Photo\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-16T03:07:01+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
+          }
+        ],
+        "missing_items": [
+          "successful GDELT additional-source metadata search",
+          "any GDELT article-metadata candidates remain unverified leads; independent source pages and candidate footage have not been opened or inspected",
+          "event date, local time/timezone, location, event type, and participants remain unverified; upload timestamps are not event time",
+          "no configured source provides source-specific reuse-rights evidence; rights have not been established or reviewed"
+        ],
+        "event_identity_status": "unassigned_event_lead",
+        "event_identity_evidence_gaps": [
+          "event date",
+          "local event time and timezone or stated day-level precision",
+          "location",
+          "event type/title confirmation",
+          "participant confirmation"
+        ],
+        "reuse_rights_research_status": "not_attempted_no_configured_evidence_source",
+        "reuse_rights_research_blocker": "No configured source provides source-specific reuse-rights evidence; public availability and GDELT article metadata do not establish rights.",
+        "reuse_rights_evidence_urls": []
+      },
+      "media_review_gate": {
+        "status": "not_started_blocked_waiting_for_authorization_and_rights",
+        "blocked_at_utc": "2026-12-16T03:07:01+00:00",
+        "run_id": "49707212152",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49707212152",
+        "missing_items": [
+          "explicit processing authorization naming video ID Bx9iNKSgokk",
+          "source-specific reuse-rights evidence and confirmation; the polling request does not grant reuse rights",
+          "verified event identity and same-event/source match",
+          "direct frame/audio inspection on an authorized GitHub-hosted runner"
+        ],
+        "media_inspection_status": "blocked_not_attempted",
+        "authorization_status": "not_provided_for_this_video",
+        "reuse_rights_status": "unknown_not_inferred",
+        "publication_status": "not_published"
+      }
+    },
+    "K5iR9may1As": {
+      "video_id": "K5iR9may1As",
+      "title": "President Trump and the First Lady Greet the President of the People's Republic of China",
+      "publisher": "The White House",
+      "official_video_url": "https://www.youtube.com/watch?v=K5iR9may1As",
+      "official_channel_url": "https://www.youtube.com/@WhiteHouse/videos",
+      "published_timestamp_unix": null,
+      "upload_date_metadata": null,
+      "duration_seconds": 101,
+      "metadata_discovery": {
+        "started_status": "metadata_discovery_started",
+        "status": "metadata_discovery_completed",
+        "started_at_utc": "2026-12-16T03:06:59+00:00",
+        "completed_at_utc": "2026-12-16T03:07:01+00:00",
+        "source_url": "https://www.youtube.com/@WhiteHouse/videos",
+        "run_id": "49707212152",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49707212152"
+      },
+      "official_source_page_research": {
+        "status": "completed",
+        "requested_url": "https://www.youtube.com/watch?v=K5iR9may1As",
+        "final_url": "https://www.youtube.com/watch?v=K5iR9may1As",
+        "http_status": 200,
+        "researched_at_utc": "2026-12-16T03:07:01+00:00",
+        "research_scope": "official watch-page HTML metadata only",
+        "page_title": null,
+        "page_description": null,
+        "canonical_url": "undefined"
+      },
+      "event_source_research": {
+        "status": "completed_with_search_failure",
+        "started_at_utc": "2026-12-16T03:07:01+00:00",
+        "completed_at_utc": "2026-12-16T03:07:26+00:00",
+        "run_id": "49707212152",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49707212152",
+        "official_page_research_status": "completed",
+        "additional_source_search": {
+          "status": "failed",
+          "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+          "query": "\"President Trump and the First Lady Greet the President of the People's Republic of China\"",
+          "timespan": "1w",
+          "researched_at_utc": "2026-12-16T03:07:01+00:00",
+          "research_scope": "GDELT article metadata search only",
+          "candidate_count": 0,
+          "candidates": [],
+          "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+        },
+        "additional_source_search_started_at_utc": "2026-12-16T03:07:01+00:00",
+        "additional_source_search_attempts": [
+          {
+            "started_at_utc": "2026-12-16T03:07:01+00:00",
+            "completed_at_utc": "2026-12-16T03:07:26+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "49707212152",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49707212152",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump and the First Lady Greet the President of the People's Republic of China\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-16T03:07:01+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
+          }
+        ],
+        "missing_items": [
+          "successful GDELT additional-source metadata search",
+          "any GDELT article-metadata candidates remain unverified leads; independent source pages and candidate footage have not been opened or inspected",
+          "event date, local time/timezone, location, event type, and participants remain unverified; upload timestamps are not event time",
+          "no configured source provides source-specific reuse-rights evidence; rights have not been established or reviewed"
+        ],
+        "event_identity_status": "unassigned_event_lead",
+        "event_identity_evidence_gaps": [
+          "event date",
+          "local event time and timezone or stated day-level precision",
+          "location",
+          "event type/title confirmation",
+          "participant confirmation"
+        ],
+        "reuse_rights_research_status": "not_attempted_no_configured_evidence_source",
+        "reuse_rights_research_blocker": "No configured source provides source-specific reuse-rights evidence; public availability and GDELT article metadata do not establish rights.",
+        "reuse_rights_evidence_urls": []
+      },
+      "media_review_gate": {
+        "status": "not_started_blocked_waiting_for_authorization_and_rights",
+        "blocked_at_utc": "2026-12-16T03:07:01+00:00",
+        "run_id": "49707212152",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49707212152",
+        "missing_items": [
+          "explicit processing authorization naming video ID K5iR9may1As",
+          "source-specific reuse-rights evidence and confirmation; the polling request does not grant reuse rights",
+          "verified event identity and same-event/source match",
+          "direct frame/audio inspection on an authorized GitHub-hosted runner"
+        ],
+        "media_inspection_status": "blocked_not_attempted",
+        "authorization_status": "not_provided_for_this_video",
+        "reuse_rights_status": "unknown_not_inferred",
+        "publication_status": "not_published"
+      }
     }
   },
   "last_run": {
-    "run_id": "49488402567",
-    "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49488402567",
-    "started_at_utc": "2026-12-15T07:29:30+00:00",
-    "completed_at_utc": "2026-12-15T07:31:08+00:00",
+    "run_id": "49707212152",
+    "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49707212152",
+    "started_at_utc": "2026-12-16T03:06:59+00:00",
+    "completed_at_utc": "2026-12-16T03:08:44+00:00",
     "status": "success"
   }
 }
