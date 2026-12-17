@@ -22171,22 +22171,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-10-16T12:59:21+00:00",
-        "completed_at_utc": "2026-12-02T14:11:22+00:00",
-        "run_id": "46899466957",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/46899466957",
+        "completed_at_utc": "2026-12-17T15:28:19+00:00",
+        "run_id": "50088576835",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/50088576835",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"25th Anniversary of 9/11 at the Pentagon\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-12-02T14:11:10+00:00",
+          "researched_at_utc": "2026-12-17T15:28:06+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
           "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
         },
-        "additional_source_search_started_at_utc": "2026-12-02T14:11:10+00:00",
+        "additional_source_search_started_at_utc": "2026-12-17T15:28:06+00:00",
         "missing_items": [
           "successful GDELT additional-source metadata search",
           "any GDELT article-metadata candidates remain unverified leads; independent source pages and candidate footage have not been opened or inspected",
@@ -22541,6 +22541,25 @@
               "query": "\"25th Anniversary of 9/11 at the Pentagon\"",
               "timespan": "1w",
               "researched_at_utc": "2026-12-02T14:11:10+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
+          },
+          {
+            "started_at_utc": "2026-12-17T15:28:06+00:00",
+            "completed_at_utc": "2026-12-17T15:28:19+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "50088576835",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/50088576835",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"25th Anniversary of 9/11 at the Pentagon\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-17T15:28:06+00:00",
               "research_scope": "GDELT article metadata search only",
               "candidate_count": 0,
               "candidates": [],
@@ -23044,22 +23063,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-10-16T12:59:21+00:00",
-        "completed_at_utc": "2026-12-03T16:37:22+00:00",
-        "run_id": "47152602612",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/47152602612",
+        "completed_at_utc": "2026-12-17T15:29:05+00:00",
+        "run_id": "50088576835",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/50088576835",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"President Donald J. Trump in Ireland: Postcard Edition 🇺🇸🤝🇮🇪\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-12-03T16:37:11+00:00",
+          "researched_at_utc": "2026-12-17T15:28:51+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
-          "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+          "error": "GDELT metadata response must contain an articles list."
         },
-        "additional_source_search_started_at_utc": "2026-12-03T16:37:11+00:00",
+        "additional_source_search_started_at_utc": "2026-12-17T15:28:51+00:00",
         "missing_items": [
           "successful GDELT additional-source metadata search",
           "any GDELT article-metadata candidates remain unverified leads; independent source pages and candidate footage have not been opened or inspected",
@@ -23418,6 +23437,25 @@
               "candidate_count": 0,
               "candidates": [],
               "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
+          },
+          {
+            "started_at_utc": "2026-12-17T15:28:51+00:00",
+            "completed_at_utc": "2026-12-17T15:29:05+00:00",
+            "status": "failed",
+            "error": "GDELT metadata response must contain an articles list.",
+            "run_id": "50088576835",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/50088576835",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Donald J. Trump in Ireland: Postcard Edition 🇺🇸🤝🇮🇪\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-17T15:28:51+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT metadata response must contain an articles list."
             }
           }
         ]
@@ -46865,22 +46903,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-10-28T02:09:28+00:00",
-        "completed_at_utc": "2026-12-03T16:37:11+00:00",
-        "run_id": "47152602612",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/47152602612",
+        "completed_at_utc": "2026-12-17T15:28:51+00:00",
+        "run_id": "50088576835",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/50088576835",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"Lego Music Video\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-12-03T16:37:00+00:00",
+          "researched_at_utc": "2026-12-17T15:28:40+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
           "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
         },
-        "additional_source_search_started_at_utc": "2026-12-03T16:37:00+00:00",
+        "additional_source_search_started_at_utc": "2026-12-17T15:28:40+00:00",
         "additional_source_search_attempts": [
           {
             "started_at_utc": "2026-10-28T02:09:28+00:00",
@@ -46990,6 +47028,25 @@
               "query": "\"Lego Music Video\"",
               "timespan": "1w",
               "researched_at_utc": "2026-12-03T16:37:00+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
+          },
+          {
+            "started_at_utc": "2026-12-17T15:28:40+00:00",
+            "completed_at_utc": "2026-12-17T15:28:51+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "50088576835",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/50088576835",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"Lego Music Video\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-17T15:28:40+00:00",
               "research_scope": "GDELT article metadata search only",
               "candidate_count": 0,
               "candidates": [],
@@ -48610,22 +48667,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-11-01T19:37:05+00:00",
-        "completed_at_utc": "2026-12-02T14:11:32+00:00",
-        "run_id": "46899466957",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/46899466957",
+        "completed_at_utc": "2026-12-17T15:28:30+00:00",
+        "run_id": "50088576835",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/50088576835",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"President Trump Welcomes Back Stephen Hubbard\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-12-02T14:11:22+00:00",
+          "researched_at_utc": "2026-12-17T15:28:19+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
           "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
         },
-        "additional_source_search_started_at_utc": "2026-12-02T14:11:22+00:00",
+        "additional_source_search_started_at_utc": "2026-12-17T15:28:19+00:00",
         "additional_source_search_attempts": [
           {
             "started_at_utc": "2026-11-01T19:37:05+00:00",
@@ -48716,6 +48773,25 @@
               "query": "\"President Trump Welcomes Back Stephen Hubbard\"",
               "timespan": "1w",
               "researched_at_utc": "2026-12-02T14:11:22+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
+          },
+          {
+            "started_at_utc": "2026-12-17T15:28:19+00:00",
+            "completed_at_utc": "2026-12-17T15:28:30+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "50088576835",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/50088576835",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump Welcomes Back Stephen Hubbard\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-17T15:28:19+00:00",
               "research_scope": "GDELT article metadata search only",
               "candidate_count": 0,
               "candidates": [],
@@ -54387,22 +54463,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-12-03T16:36:48+00:00",
-        "completed_at_utc": "2026-12-03T16:37:00+00:00",
-        "run_id": "47152602612",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/47152602612",
+        "completed_at_utc": "2026-12-17T15:28:40+00:00",
+        "run_id": "50088576835",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/50088576835",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"President Trump Tours The People's House, a White House Museum\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-12-03T16:36:48+00:00",
+          "researched_at_utc": "2026-12-17T15:28:30+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
           "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
         },
-        "additional_source_search_started_at_utc": "2026-12-03T16:36:48+00:00",
+        "additional_source_search_started_at_utc": "2026-12-17T15:28:30+00:00",
         "additional_source_search_attempts": [
           {
             "started_at_utc": "2026-12-03T16:36:48+00:00",
@@ -54417,6 +54493,25 @@
               "query": "\"President Trump Tours The People's House, a White House Museum\"",
               "timespan": "1w",
               "researched_at_utc": "2026-12-03T16:36:48+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
+          },
+          {
+            "started_at_utc": "2026-12-17T15:28:30+00:00",
+            "completed_at_utc": "2026-12-17T15:28:40+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "50088576835",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/50088576835",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump Tours The People's House, a White House Museum\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-17T15:28:30+00:00",
               "research_scope": "GDELT article metadata search only",
               "candidate_count": 0,
               "candidates": [],
@@ -57578,10 +57673,10 @@
     }
   },
   "last_run": {
-    "run_id": "50013960144",
-    "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/50013960144",
-    "started_at_utc": "2026-12-17T08:50:04+00:00",
-    "completed_at_utc": "2026-12-17T08:51:14+00:00",
+    "run_id": "50088576835",
+    "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/50088576835",
+    "started_at_utc": "2026-12-17T15:28:05+00:00",
+    "completed_at_utc": "2026-12-17T15:29:05+00:00",
     "status": "success"
   }
 }
