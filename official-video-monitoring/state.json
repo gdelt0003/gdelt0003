@@ -45284,22 +45284,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-10-22T23:40:23+00:00",
-        "completed_at_utc": "2026-12-08T13:33:05+00:00",
-        "run_id": "48071097301",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/48071097301",
+        "completed_at_utc": "2026-12-20T19:46:38+00:00",
+        "run_id": "50671500680",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/50671500680",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"President Trump Gaggles with Press Upon Departure from the White House, Oct. 22, 2026\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-12-08T13:32:52+00:00",
+          "researched_at_utc": "2026-12-20T19:46:26+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
-          "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+          "error": "GDELT article metadata request failed: Expecting value: line 1 column 1 (char 0)"
         },
-        "additional_source_search_started_at_utc": "2026-12-08T13:32:52+00:00",
+        "additional_source_search_started_at_utc": "2026-12-20T19:46:26+00:00",
         "additional_source_search_attempts": [
           {
             "started_at_utc": "2026-10-22T23:40:23+00:00",
@@ -45451,6 +45451,25 @@
               "candidate_count": 0,
               "candidates": [],
               "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
+          },
+          {
+            "started_at_utc": "2026-12-20T19:46:26+00:00",
+            "completed_at_utc": "2026-12-20T19:46:38+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: Expecting value: line 1 column 1 (char 0)",
+            "run_id": "50671500680",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/50671500680",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump Gaggles with Press Upon Departure from the White House, Oct. 22, 2026\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-20T19:46:26+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: Expecting value: line 1 column 1 (char 0)"
             }
           }
         ],
@@ -46232,22 +46251,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-10-25T23:11:13+00:00",
-        "completed_at_utc": "2026-12-08T13:33:18+00:00",
-        "run_id": "48071097301",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/48071097301",
+        "completed_at_utc": "2026-12-20T19:46:49+00:00",
+        "run_id": "50671500680",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/50671500680",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"President Trump Hosts Cyber Crime Roundtable\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-12-08T13:33:05+00:00",
+          "researched_at_utc": "2026-12-20T19:46:38+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
           "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
         },
-        "additional_source_search_started_at_utc": "2026-12-08T13:33:05+00:00",
+        "additional_source_search_started_at_utc": "2026-12-20T19:46:38+00:00",
         "additional_source_search_attempts": [
           {
             "started_at_utc": "2026-10-25T23:11:13+00:00",
@@ -46381,6 +46400,25 @@
               "candidates": [],
               "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
             }
+          },
+          {
+            "started_at_utc": "2026-12-20T19:46:38+00:00",
+            "completed_at_utc": "2026-12-20T19:46:49+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "50671500680",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/50671500680",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump Hosts Cyber Crime Roundtable\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-20T19:46:38+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
           }
         ],
         "missing_items": [
@@ -46450,22 +46488,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-10-25T23:11:13+00:00",
-        "completed_at_utc": "2026-12-09T00:18:31+00:00",
-        "run_id": "48194703366",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/48194703366",
+        "completed_at_utc": "2026-12-20T19:47:27+00:00",
+        "run_id": "50671500680",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/50671500680",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"The Cost of Socialism\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-12-09T00:18:10+00:00",
+          "researched_at_utc": "2026-12-20T19:47:12+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
           "error": "GDELT metadata response must contain an articles list."
         },
-        "additional_source_search_started_at_utc": "2026-12-09T00:18:10+00:00",
+        "additional_source_search_started_at_utc": "2026-12-20T19:47:12+00:00",
         "additional_source_search_attempts": [
           {
             "started_at_utc": "2026-10-25T23:11:13+00:00",
@@ -46594,6 +46632,25 @@
               "query": "\"The Cost of Socialism\"",
               "timespan": "1w",
               "researched_at_utc": "2026-12-09T00:18:10+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT metadata response must contain an articles list."
+            }
+          },
+          {
+            "started_at_utc": "2026-12-20T19:47:12+00:00",
+            "completed_at_utc": "2026-12-20T19:47:27+00:00",
+            "status": "failed",
+            "error": "GDELT metadata response must contain an articles list.",
+            "run_id": "50671500680",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/50671500680",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"The Cost of Socialism\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-20T19:47:12+00:00",
               "research_scope": "GDELT article metadata search only",
               "candidate_count": 0,
               "candidates": [],
@@ -56969,22 +57026,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-12-09T00:17:56+00:00",
-        "completed_at_utc": "2026-12-09T00:18:10+00:00",
-        "run_id": "48194703366",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/48194703366",
+        "completed_at_utc": "2026-12-20T19:47:00+00:00",
+        "run_id": "50671500680",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/50671500680",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"President Trump Delivers Remarks at the National Defense Forum\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-12-09T00:17:57+00:00",
+          "researched_at_utc": "2026-12-20T19:46:49+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
           "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
         },
-        "additional_source_search_started_at_utc": "2026-12-09T00:17:57+00:00",
+        "additional_source_search_started_at_utc": "2026-12-20T19:46:49+00:00",
         "additional_source_search_attempts": [
           {
             "started_at_utc": "2026-12-09T00:17:57+00:00",
@@ -56999,6 +57056,25 @@
               "query": "\"President Trump Delivers Remarks at the National Defense Forum\"",
               "timespan": "1w",
               "researched_at_utc": "2026-12-09T00:17:57+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
+          },
+          {
+            "started_at_utc": "2026-12-20T19:46:49+00:00",
+            "completed_at_utc": "2026-12-20T19:47:00+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "50671500680",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/50671500680",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump Delivers Remarks at the National Defense Forum\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-20T19:46:49+00:00",
               "research_scope": "GDELT article metadata search only",
               "candidate_count": 0,
               "candidates": [],
@@ -57073,22 +57149,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-12-09T00:17:56+00:00",
-        "completed_at_utc": "2026-12-09T00:18:10+00:00",
-        "run_id": "48194703366",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/48194703366",
+        "completed_at_utc": "2026-12-20T19:47:12+00:00",
+        "run_id": "50671500680",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/50671500680",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"President Trump and the First Lady Attend the 49th Annual Trump Kennedy Center Honors\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-12-09T00:17:57+00:00",
+          "researched_at_utc": "2026-12-20T19:47:00+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
           "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
         },
-        "additional_source_search_started_at_utc": "2026-12-09T00:17:57+00:00",
+        "additional_source_search_started_at_utc": "2026-12-20T19:47:00+00:00",
         "additional_source_search_attempts": [
           {
             "started_at_utc": "2026-12-09T00:17:57+00:00",
@@ -57103,6 +57179,25 @@
               "query": "\"President Trump and the First Lady Attend the 49th Annual Trump Kennedy Center Honors\"",
               "timespan": "1w",
               "researched_at_utc": "2026-12-09T00:17:57+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
+          },
+          {
+            "started_at_utc": "2026-12-20T19:47:00+00:00",
+            "completed_at_utc": "2026-12-20T19:47:12+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "50671500680",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/50671500680",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump and the First Lady Attend the 49th Annual Trump Kennedy Center Honors\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-20T19:47:00+00:00",
               "research_scope": "GDELT article metadata search only",
               "candidate_count": 0,
               "candidates": [],
@@ -59435,10 +59530,10 @@
     }
   },
   "last_run": {
-    "run_id": "50646561183",
-    "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/50646561183",
-    "started_at_utc": "2026-12-20T15:53:19+00:00",
-    "completed_at_utc": "2026-12-20T15:54:24+00:00",
+    "run_id": "50671500680",
+    "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/50671500680",
+    "started_at_utc": "2026-12-20T19:46:24+00:00",
+    "completed_at_utc": "2026-12-20T19:47:27+00:00",
     "status": "success"
   }
 }
