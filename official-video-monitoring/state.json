@@ -14248,22 +14248,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-10-16T12:58:57+00:00",
-        "completed_at_utc": "2026-12-15T07:30:34+00:00",
-        "run_id": "49488402567",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49488402567",
+        "completed_at_utc": "2026-12-24T00:13:44+00:00",
+        "run_id": "51470716400",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/51470716400",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"President Trump Attends the Texas vs. Tennessee Football Game: Postcard Edition\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-12-15T07:30:19+00:00",
+          "researched_at_utc": "2026-12-24T00:13:32+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
           "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
         },
-        "additional_source_search_started_at_utc": "2026-12-15T07:30:19+00:00",
+        "additional_source_search_started_at_utc": "2026-12-24T00:13:32+00:00",
         "missing_items": [
           "successful GDELT additional-source metadata search",
           "any GDELT article-metadata candidates remain unverified leads; independent source pages and candidate footage have not been opened or inspected",
@@ -14637,6 +14637,25 @@
               "query": "\"President Trump Attends the Texas vs. Tennessee Football Game: Postcard Edition\"",
               "timespan": "1w",
               "researched_at_utc": "2026-12-15T07:30:19+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
+          },
+          {
+            "started_at_utc": "2026-12-24T00:13:32+00:00",
+            "completed_at_utc": "2026-12-24T00:13:44+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "51470716400",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/51470716400",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump Attends the Texas vs. Tennessee Football Game: Postcard Edition\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-24T00:13:32+00:00",
               "research_scope": "GDELT article metadata search only",
               "candidate_count": 0,
               "candidates": [],
@@ -52172,22 +52191,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-11-06T23:49:31+00:00",
-        "completed_at_utc": "2026-12-15T07:30:03+00:00",
-        "run_id": "49488402567",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49488402567",
+        "completed_at_utc": "2026-12-24T00:13:19+00:00",
+        "run_id": "51470716400",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/51470716400",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"Secretary of War Pete Hegseth is delivering a stronger military, a safer America\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-12-15T07:29:53+00:00",
+          "researched_at_utc": "2026-12-24T00:13:07+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
           "error": "GDELT article metadata request failed: Expecting value: line 1 column 1 (char 0)"
         },
-        "additional_source_search_started_at_utc": "2026-12-15T07:29:53+00:00",
+        "additional_source_search_started_at_utc": "2026-12-24T00:13:07+00:00",
         "additional_source_search_attempts": [
           {
             "started_at_utc": "2026-11-06T23:49:32+00:00",
@@ -52283,6 +52302,25 @@
               "candidates": [],
               "error": "GDELT article metadata request failed: Expecting value: line 1 column 1 (char 0)"
             }
+          },
+          {
+            "started_at_utc": "2026-12-24T00:13:07+00:00",
+            "completed_at_utc": "2026-12-24T00:13:19+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: Expecting value: line 1 column 1 (char 0)",
+            "run_id": "51470716400",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/51470716400",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"Secretary of War Pete Hegseth is delivering a stronger military, a safer America\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-24T00:13:07+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: Expecting value: line 1 column 1 (char 0)"
+            }
           }
         ],
         "missing_items": [
@@ -52352,22 +52390,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-11-06T23:49:31+00:00",
-        "completed_at_utc": "2026-12-15T07:30:19+00:00",
-        "run_id": "49488402567",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49488402567",
+        "completed_at_utc": "2026-12-24T00:13:32+00:00",
+        "run_id": "51470716400",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/51470716400",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"President Trump Gaggles with Press Upon Arrival at Joint Base Andrews, MD, Nov. 6, 2026\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-12-15T07:30:03+00:00",
+          "researched_at_utc": "2026-12-24T00:13:19+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
           "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
         },
-        "additional_source_search_started_at_utc": "2026-12-15T07:30:03+00:00",
+        "additional_source_search_started_at_utc": "2026-12-24T00:13:19+00:00",
         "additional_source_search_attempts": [
           {
             "started_at_utc": "2026-11-06T23:49:32+00:00",
@@ -52458,6 +52496,25 @@
               "query": "\"President Trump Gaggles with Press Upon Arrival at Joint Base Andrews, MD, Nov. 6, 2026\"",
               "timespan": "1w",
               "researched_at_utc": "2026-12-15T07:30:03+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
+          },
+          {
+            "started_at_utc": "2026-12-24T00:13:19+00:00",
+            "completed_at_utc": "2026-12-24T00:13:32+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "51470716400",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/51470716400",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump Gaggles with Press Upon Arrival at Joint Base Andrews, MD, Nov. 6, 2026\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-24T00:13:19+00:00",
               "research_scope": "GDELT article metadata search only",
               "candidate_count": 0,
               "candidates": [],
@@ -59310,22 +59367,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-12-15T07:29:32+00:00",
-        "completed_at_utc": "2026-12-15T07:29:52+00:00",
-        "run_id": "49488402567",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49488402567",
+        "completed_at_utc": "2026-12-24T00:12:55+00:00",
+        "run_id": "51470716400",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/51470716400",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"President Trump and the First Lady Participate in a G20 Banquet Dinner\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-12-15T07:29:33+00:00",
+          "researched_at_utc": "2026-12-24T00:12:39+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
-          "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+          "error": "GDELT metadata response must contain an articles list."
         },
-        "additional_source_search_started_at_utc": "2026-12-15T07:29:33+00:00",
+        "additional_source_search_started_at_utc": "2026-12-24T00:12:39+00:00",
         "additional_source_search_attempts": [
           {
             "started_at_utc": "2026-12-15T07:29:33+00:00",
@@ -59344,6 +59401,25 @@
               "candidate_count": 0,
               "candidates": [],
               "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
+          },
+          {
+            "started_at_utc": "2026-12-24T00:12:39+00:00",
+            "completed_at_utc": "2026-12-24T00:12:55+00:00",
+            "status": "failed",
+            "error": "GDELT metadata response must contain an articles list.",
+            "run_id": "51470716400",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/51470716400",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump and the First Lady Participate in a G20 Banquet Dinner\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-24T00:12:39+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT metadata response must contain an articles list."
             }
           }
         ],
@@ -59414,22 +59490,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-12-15T07:29:32+00:00",
-        "completed_at_utc": "2026-12-15T07:29:53+00:00",
-        "run_id": "49488402567",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49488402567",
+        "completed_at_utc": "2026-12-24T00:13:07+00:00",
+        "run_id": "51470716400",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/51470716400",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"President Trump and the First Lady Greet G20 Leaders and Spouses\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-12-15T07:29:33+00:00",
+          "researched_at_utc": "2026-12-24T00:12:55+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
           "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
         },
-        "additional_source_search_started_at_utc": "2026-12-15T07:29:33+00:00",
+        "additional_source_search_started_at_utc": "2026-12-24T00:12:55+00:00",
         "additional_source_search_attempts": [
           {
             "started_at_utc": "2026-12-15T07:29:33+00:00",
@@ -59444,6 +59520,25 @@
               "query": "\"President Trump and the First Lady Greet G20 Leaders and Spouses\"",
               "timespan": "1w",
               "researched_at_utc": "2026-12-15T07:29:33+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
+          },
+          {
+            "started_at_utc": "2026-12-24T00:12:55+00:00",
+            "completed_at_utc": "2026-12-24T00:13:07+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "51470716400",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/51470716400",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump and the First Lady Greet G20 Leaders and Spouses\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-24T00:12:55+00:00",
               "research_scope": "GDELT article metadata search only",
               "candidate_count": 0,
               "candidates": [],
@@ -61083,10 +61178,10 @@
     }
   },
   "last_run": {
-    "run_id": "51425858157",
-    "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/51425858157",
-    "started_at_utc": "2026-12-23T20:03:02+00:00",
-    "completed_at_utc": "2026-12-23T20:04:30+00:00",
+    "run_id": "51470716400",
+    "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/51470716400",
+    "started_at_utc": "2026-12-24T00:12:37+00:00",
+    "completed_at_utc": "2026-12-24T00:13:44+00:00",
     "status": "success"
   }
 }
