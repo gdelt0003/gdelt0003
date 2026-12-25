@@ -20758,22 +20758,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-10-16T12:59:10+00:00",
-        "completed_at_utc": "2026-12-17T02:33:33+00:00",
-        "run_id": "49960173465",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49960173465",
+        "completed_at_utc": "2026-12-25T12:41:41+00:00",
+        "run_id": "51786657639",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/51786657639",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"President Trump Attends the United Nations General Assembly\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-12-17T02:33:21+00:00",
+          "researched_at_utc": "2026-12-25T12:41:29+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
           "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
         },
-        "additional_source_search_started_at_utc": "2026-12-17T02:33:21+00:00",
+        "additional_source_search_started_at_utc": "2026-12-25T12:41:29+00:00",
         "missing_items": [
           "successful GDELT additional-source metadata search",
           "any GDELT article-metadata candidates remain unverified leads; independent source pages and candidate footage have not been opened or inspected",
@@ -21152,6 +21152,25 @@
               "candidates": [],
               "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
             }
+          },
+          {
+            "started_at_utc": "2026-12-25T12:41:29+00:00",
+            "completed_at_utc": "2026-12-25T12:41:41+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "51786657639",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/51786657639",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump Attends the United Nations General Assembly\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-25T12:41:29+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
           }
         ]
       },
@@ -21204,22 +21223,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-10-16T12:59:12+00:00",
-        "completed_at_utc": "2026-12-17T02:33:46+00:00",
-        "run_id": "49960173465",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49960173465",
+        "completed_at_utc": "2026-12-25T12:41:52+00:00",
+        "run_id": "51786657639",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/51786657639",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"President Trump and the First Lady Arrive to the United Nations General Assembly\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-12-17T02:33:33+00:00",
+          "researched_at_utc": "2026-12-25T12:41:41+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
           "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
         },
-        "additional_source_search_started_at_utc": "2026-12-17T02:33:33+00:00",
+        "additional_source_search_started_at_utc": "2026-12-25T12:41:41+00:00",
         "missing_items": [
           "successful GDELT additional-source metadata search",
           "any GDELT article-metadata candidates remain unverified leads; independent source pages and candidate footage have not been opened or inspected",
@@ -21598,6 +21617,25 @@
               "candidates": [],
               "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
             }
+          },
+          {
+            "started_at_utc": "2026-12-25T12:41:41+00:00",
+            "completed_at_utc": "2026-12-25T12:41:52+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "51786657639",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/51786657639",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump and the First Lady Arrive to the United Nations General Assembly\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-25T12:41:41+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
           }
         ]
       },
@@ -21650,22 +21688,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-10-16T12:59:20+00:00",
-        "completed_at_utc": "2026-12-17T02:33:58+00:00",
-        "run_id": "49960173465",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/49960173465",
+        "completed_at_utc": "2026-12-25T12:42:03+00:00",
+        "run_id": "51786657639",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/51786657639",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"2025 United Nations General Assembly Highlights\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-12-17T02:33:46+00:00",
+          "researched_at_utc": "2026-12-25T12:41:52+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
           "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
         },
-        "additional_source_search_started_at_utc": "2026-12-17T02:33:46+00:00",
+        "additional_source_search_started_at_utc": "2026-12-25T12:41:52+00:00",
         "missing_items": [
           "successful GDELT additional-source metadata search",
           "any GDELT article-metadata candidates remain unverified leads; independent source pages and candidate footage have not been opened or inspected",
@@ -22039,6 +22077,25 @@
               "query": "\"2025 United Nations General Assembly Highlights\"",
               "timespan": "1w",
               "researched_at_utc": "2026-12-17T02:33:46+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
+          },
+          {
+            "started_at_utc": "2026-12-25T12:41:52+00:00",
+            "completed_at_utc": "2026-12-25T12:42:03+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "51786657639",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/51786657639",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"2025 United Nations General Assembly Highlights\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-25T12:41:52+00:00",
               "research_scope": "GDELT article metadata search only",
               "candidate_count": 0,
               "candidates": [],
@@ -56877,22 +56934,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-12-02T14:10:17+00:00",
-        "completed_at_utc": "2026-12-17T08:50:33+00:00",
-        "run_id": "50013960144",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/50013960144",
+        "completed_at_utc": "2026-12-25T12:42:26+00:00",
+        "run_id": "51786657639",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/51786657639",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"President Trump Participates in a Colonnade Walk with the President of the Republic of Azerbaijan\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-12-17T08:50:20+00:00",
+          "researched_at_utc": "2026-12-25T12:42:15+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
-          "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+          "error": "GDELT article metadata request failed: Expecting value: line 1 column 1 (char 0)"
         },
-        "additional_source_search_started_at_utc": "2026-12-17T08:50:20+00:00",
+        "additional_source_search_started_at_utc": "2026-12-25T12:42:15+00:00",
         "additional_source_search_attempts": [
           {
             "started_at_utc": "2026-12-02T14:10:18+00:00",
@@ -56930,6 +56987,25 @@
               "candidate_count": 0,
               "candidates": [],
               "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
+          },
+          {
+            "started_at_utc": "2026-12-25T12:42:15+00:00",
+            "completed_at_utc": "2026-12-25T12:42:26+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: Expecting value: line 1 column 1 (char 0)",
+            "run_id": "51786657639",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/51786657639",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump Participates in a Colonnade Walk with the President of the Republic of Azerbaijan\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-25T12:42:15+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: Expecting value: line 1 column 1 (char 0)"
             }
           }
         ],
@@ -57000,22 +57076,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-12-02T14:10:17+00:00",
-        "completed_at_utc": "2026-12-17T08:50:20+00:00",
-        "run_id": "50013960144",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/50013960144",
+        "completed_at_utc": "2026-12-25T12:42:15+00:00",
+        "run_id": "51786657639",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/51786657639",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"President Trump Greets the President of the Republic of Azerbaijan\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-12-17T08:50:06+00:00",
+          "researched_at_utc": "2026-12-25T12:42:03+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
           "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
         },
-        "additional_source_search_started_at_utc": "2026-12-17T08:50:06+00:00",
+        "additional_source_search_started_at_utc": "2026-12-25T12:42:03+00:00",
         "additional_source_search_attempts": [
           {
             "started_at_utc": "2026-12-02T14:10:17+00:00",
@@ -57049,6 +57125,25 @@
               "query": "\"President Trump Greets the President of the Republic of Azerbaijan\"",
               "timespan": "1w",
               "researched_at_utc": "2026-12-17T08:50:06+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
+          },
+          {
+            "started_at_utc": "2026-12-25T12:42:03+00:00",
+            "completed_at_utc": "2026-12-25T12:42:15+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "51786657639",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/51786657639",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump Greets the President of the Republic of Azerbaijan\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-25T12:42:03+00:00",
               "research_scope": "GDELT article metadata search only",
               "candidate_count": 0,
               "candidates": [],
@@ -61861,10 +61956,10 @@
     }
   },
   "last_run": {
-    "run_id": "51734521074",
-    "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/51734521074",
-    "started_at_utc": "2026-12-25T05:48:41+00:00",
-    "completed_at_utc": "2026-12-25T05:49:55+00:00",
+    "run_id": "51786657639",
+    "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/51786657639",
+    "started_at_utc": "2026-12-25T12:41:28+00:00",
+    "completed_at_utc": "2026-12-25T12:42:26+00:00",
     "status": "success"
   }
 }
