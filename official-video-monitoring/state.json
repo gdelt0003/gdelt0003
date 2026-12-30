@@ -1724,22 +1724,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-10-16T12:58:16+00:00",
-        "completed_at_utc": "2026-12-21T01:51:17+00:00",
-        "run_id": "50710133006",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/50710133006",
+        "completed_at_utc": "2026-12-30T11:11:05+00:00",
+        "run_id": "52737606102",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/52737606102",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"President Trump Gaggles with Press Upon Departure from the White House, Oct. 13, 2026\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-12-21T01:51:06+00:00",
+          "researched_at_utc": "2026-12-30T11:10:52+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
           "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
         },
-        "additional_source_search_started_at_utc": "2026-12-21T01:51:06+00:00",
+        "additional_source_search_started_at_utc": "2026-12-30T11:10:52+00:00",
         "missing_items": [
           "successful GDELT additional-source metadata search",
           "any GDELT article-metadata candidates remain unverified leads; independent source pages and candidate footage have not been opened or inspected",
@@ -2137,6 +2137,25 @@
               "candidates": [],
               "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
             }
+          },
+          {
+            "started_at_utc": "2026-12-30T11:10:52+00:00",
+            "completed_at_utc": "2026-12-30T11:11:05+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "52737606102",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/52737606102",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump Gaggles with Press Upon Departure from the White House, Oct. 13, 2026\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-30T11:10:52+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
           }
         ]
       },
@@ -2189,22 +2208,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-10-16T12:58:16+00:00",
-        "completed_at_utc": "2026-12-21T01:51:28+00:00",
-        "run_id": "50710133006",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/50710133006",
+        "completed_at_utc": "2026-12-30T11:11:19+00:00",
+        "run_id": "52737606102",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/52737606102",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"President Trump Gaggles with Press Upon Departure from the White House, Oct. 12, 2026\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-12-21T01:51:17+00:00",
+          "researched_at_utc": "2026-12-30T11:11:05+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
           "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
         },
-        "additional_source_search_started_at_utc": "2026-12-21T01:51:17+00:00",
+        "additional_source_search_started_at_utc": "2026-12-30T11:11:05+00:00",
         "missing_items": [
           "successful GDELT additional-source metadata search",
           "any GDELT article-metadata candidates remain unverified leads; independent source pages and candidate footage have not been opened or inspected",
@@ -2597,6 +2616,25 @@
               "query": "\"President Trump Gaggles with Press Upon Departure from the White House, Oct. 12, 2026\"",
               "timespan": "1w",
               "researched_at_utc": "2026-12-21T01:51:17+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
+          },
+          {
+            "started_at_utc": "2026-12-30T11:11:05+00:00",
+            "completed_at_utc": "2026-12-30T11:11:19+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "52737606102",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/52737606102",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump Gaggles with Press Upon Departure from the White House, Oct. 12, 2026\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-30T11:11:05+00:00",
               "research_scope": "GDELT article metadata search only",
               "candidate_count": 0,
               "candidates": [],
@@ -56456,22 +56494,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-11-18T18:40:55+00:00",
-        "completed_at_utc": "2026-12-21T01:51:39+00:00",
-        "run_id": "50710133006",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/50710133006",
+        "completed_at_utc": "2026-12-30T11:11:31+00:00",
+        "run_id": "52737606102",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/52737606102",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"President Trump Participates in an Arrival Ceremony\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-12-21T01:51:28+00:00",
+          "researched_at_utc": "2026-12-30T11:11:19+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
-          "error": "GDELT metadata response must contain an articles list."
+          "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
         },
-        "additional_source_search_started_at_utc": "2026-12-21T01:51:28+00:00",
+        "additional_source_search_started_at_utc": "2026-12-30T11:11:19+00:00",
         "additional_source_search_attempts": [
           {
             "started_at_utc": "2026-11-18T18:40:56+00:00",
@@ -56547,6 +56585,25 @@
               "candidate_count": 0,
               "candidates": [],
               "error": "GDELT metadata response must contain an articles list."
+            }
+          },
+          {
+            "started_at_utc": "2026-12-30T11:11:19+00:00",
+            "completed_at_utc": "2026-12-30T11:11:31+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "52737606102",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/52737606102",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump Participates in an Arrival Ceremony\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-30T11:11:19+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
             }
           }
         ],
@@ -57905,22 +57962,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-11-27T07:42:34+00:00",
-        "completed_at_utc": "2026-12-21T01:51:06+00:00",
-        "run_id": "50710133006",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/50710133006",
+        "completed_at_utc": "2026-12-30T11:10:52+00:00",
+        "run_id": "52737606102",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/52737606102",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"President Trump Signs Executive Orders, Nov. 26, 2026\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-12-21T01:50:54+00:00",
+          "researched_at_utc": "2026-12-30T11:10:39+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
           "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
         },
-        "additional_source_search_started_at_utc": "2026-12-21T01:50:54+00:00",
+        "additional_source_search_started_at_utc": "2026-12-30T11:10:39+00:00",
         "additional_source_search_attempts": [
           {
             "started_at_utc": "2026-11-27T07:42:34+00:00",
@@ -57973,6 +58030,25 @@
               "query": "\"President Trump Signs Executive Orders, Nov. 26, 2026\"",
               "timespan": "1w",
               "researched_at_utc": "2026-12-21T01:50:54+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
+          },
+          {
+            "started_at_utc": "2026-12-30T11:10:39+00:00",
+            "completed_at_utc": "2026-12-30T11:10:52+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "52737606102",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/52737606102",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump Signs Executive Orders, Nov. 26, 2026\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-30T11:10:39+00:00",
               "research_scope": "GDELT article metadata search only",
               "candidate_count": 0,
               "candidates": [],
@@ -60464,22 +60540,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-12-10T01:46:48+00:00",
-        "completed_at_utc": "2026-12-21T01:51:50+00:00",
-        "run_id": "50710133006",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/50710133006",
+        "completed_at_utc": "2026-12-30T11:11:43+00:00",
+        "run_id": "52737606102",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/52737606102",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"President Trump Hosts a Hanukkah Reception\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-12-21T01:51:39+00:00",
+          "researched_at_utc": "2026-12-30T11:11:31+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
           "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
         },
-        "additional_source_search_started_at_utc": "2026-12-21T01:51:39+00:00",
+        "additional_source_search_started_at_utc": "2026-12-30T11:11:31+00:00",
         "additional_source_search_attempts": [
           {
             "started_at_utc": "2026-12-10T01:46:49+00:00",
@@ -60513,6 +60589,25 @@
               "query": "\"President Trump Hosts a Hanukkah Reception\"",
               "timespan": "1w",
               "researched_at_utc": "2026-12-21T01:51:39+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
+          },
+          {
+            "started_at_utc": "2026-12-30T11:11:31+00:00",
+            "completed_at_utc": "2026-12-30T11:11:43+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "52737606102",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/52737606102",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump Hosts a Hanukkah Reception\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-30T11:11:31+00:00",
               "research_scope": "GDELT article metadata search only",
               "candidate_count": 0,
               "candidates": [],
@@ -64171,10 +64266,10 @@
     }
   },
   "last_run": {
-    "run_id": "52671079587",
-    "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/52671079587",
-    "started_at_utc": "2026-12-30T03:28:17+00:00",
-    "completed_at_utc": "2026-12-30T03:29:32+00:00",
+    "run_id": "52737606102",
+    "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/52737606102",
+    "started_at_utc": "2026-12-30T11:10:38+00:00",
+    "completed_at_utc": "2026-12-30T11:11:43+00:00",
     "status": "success"
   }
 }
