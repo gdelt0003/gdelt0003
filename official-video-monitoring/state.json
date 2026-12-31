@@ -9697,22 +9697,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-10-16T12:58:37+00:00",
-        "completed_at_utc": "2026-12-22T14:37:17+00:00",
-        "run_id": "51084271038",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/51084271038",
+        "completed_at_utc": "2026-12-31T20:43:03+00:00",
+        "run_id": "53035213273",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/53035213273",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"Americans across the country are thanking President Trump for delivering on No Tax on Tips\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-12-22T14:37:04+00:00",
+          "researched_at_utc": "2026-12-31T20:42:48+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
-          "error": "GDELT article metadata request failed: Expecting value: line 1 column 1 (char 0)"
+          "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
         },
-        "additional_source_search_started_at_utc": "2026-12-22T14:37:04+00:00",
+        "additional_source_search_started_at_utc": "2026-12-31T20:42:48+00:00",
         "missing_items": [
           "successful GDELT additional-source metadata search",
           "any GDELT article-metadata candidates remain unverified leads; independent source pages and candidate footage have not been opened or inspected",
@@ -10109,6 +10109,25 @@
               "candidate_count": 0,
               "candidates": [],
               "error": "GDELT article metadata request failed: Expecting value: line 1 column 1 (char 0)"
+            }
+          },
+          {
+            "started_at_utc": "2026-12-31T20:42:48+00:00",
+            "completed_at_utc": "2026-12-31T20:43:03+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "53035213273",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/53035213273",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"Americans across the country are thanking President Trump for delivering on No Tax on Tips\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-31T20:42:48+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
             }
           }
         ]
@@ -47782,22 +47801,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-10-23T17:30:15+00:00",
-        "completed_at_utc": "2026-12-22T14:38:07+00:00",
-        "run_id": "51084271038",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/51084271038",
+        "completed_at_utc": "2026-12-31T20:43:49+00:00",
+        "run_id": "53035213273",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/53035213273",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"President Trump Gaggles with Press Upon Departure from the White House, Oct. 23, 2026\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-12-22T14:37:55+00:00",
+          "researched_at_utc": "2026-12-31T20:43:37+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
           "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
         },
-        "additional_source_search_started_at_utc": "2026-12-22T14:37:55+00:00",
+        "additional_source_search_started_at_utc": "2026-12-31T20:43:37+00:00",
         "additional_source_search_attempts": [
           {
             "started_at_utc": "2026-10-23T17:30:16+00:00",
@@ -47964,6 +47983,25 @@
               "query": "\"President Trump Gaggles with Press Upon Departure from the White House, Oct. 23, 2026\"",
               "timespan": "1w",
               "researched_at_utc": "2026-12-22T14:37:55+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
+          },
+          {
+            "started_at_utc": "2026-12-31T20:43:37+00:00",
+            "completed_at_utc": "2026-12-31T20:43:49+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "53035213273",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/53035213273",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump Gaggles with Press Upon Departure from the White House, Oct. 23, 2026\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-31T20:43:37+00:00",
               "research_scope": "GDELT article metadata search only",
               "candidate_count": 0,
               "candidates": [],
@@ -49062,22 +49100,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-10-26T19:30:23+00:00",
-        "completed_at_utc": "2026-12-22T14:37:29+00:00",
-        "run_id": "51084271038",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/51084271038",
+        "completed_at_utc": "2026-12-31T20:43:13+00:00",
+        "run_id": "53035213273",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/53035213273",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"President Trump Gaggles with Press at Joint Base Andrews, Oct. 25, 2026\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-12-22T14:37:17+00:00",
+          "researched_at_utc": "2026-12-31T20:43:03+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
-          "error": "GDELT metadata response must contain an articles list."
+          "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
         },
-        "additional_source_search_started_at_utc": "2026-12-22T14:37:17+00:00",
+        "additional_source_search_started_at_utc": "2026-12-31T20:43:03+00:00",
         "additional_source_search_attempts": [
           {
             "started_at_utc": "2026-10-26T19:30:23+00:00",
@@ -49230,6 +49268,25 @@
               "candidates": [],
               "error": "GDELT metadata response must contain an articles list."
             }
+          },
+          {
+            "started_at_utc": "2026-12-31T20:43:03+00:00",
+            "completed_at_utc": "2026-12-31T20:43:13+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "53035213273",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/53035213273",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump Gaggles with Press at Joint Base Andrews, Oct. 25, 2026\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-31T20:43:03+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
           }
         ],
         "missing_items": [
@@ -49299,22 +49356,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-10-26T19:30:23+00:00",
-        "completed_at_utc": "2026-12-22T14:37:42+00:00",
-        "run_id": "51084271038",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/51084271038",
+        "completed_at_utc": "2026-12-31T20:43:25+00:00",
+        "run_id": "53035213273",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/53035213273",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"President Trump Gaggles with Press Upon Departure from the White House, Oct. 25, 2026\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-12-22T14:37:29+00:00",
+          "researched_at_utc": "2026-12-31T20:43:13+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
-          "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+          "error": "GDELT article metadata request failed: Expecting value: line 1 column 1 (char 0)"
         },
-        "additional_source_search_started_at_utc": "2026-12-22T14:37:29+00:00",
+        "additional_source_search_started_at_utc": "2026-12-31T20:43:13+00:00",
         "additional_source_search_attempts": [
           {
             "started_at_utc": "2026-10-26T19:30:23+00:00",
@@ -49467,6 +49524,25 @@
               "candidates": [],
               "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
             }
+          },
+          {
+            "started_at_utc": "2026-12-31T20:43:13+00:00",
+            "completed_at_utc": "2026-12-31T20:43:25+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: Expecting value: line 1 column 1 (char 0)",
+            "run_id": "53035213273",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/53035213273",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump Gaggles with Press Upon Departure from the White House, Oct. 25, 2026\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-31T20:43:13+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: Expecting value: line 1 column 1 (char 0)"
+            }
           }
         ],
         "missing_items": [
@@ -49536,22 +49612,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-10-26T19:30:23+00:00",
-        "completed_at_utc": "2026-12-22T14:37:55+00:00",
-        "run_id": "51084271038",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/51084271038",
+        "completed_at_utc": "2026-12-31T20:43:37+00:00",
+        "run_id": "53035213273",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/53035213273",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"Retribution Through Success\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-12-22T14:37:42+00:00",
+          "researched_at_utc": "2026-12-31T20:43:25+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
           "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
         },
-        "additional_source_search_started_at_utc": "2026-12-22T14:37:42+00:00",
+        "additional_source_search_started_at_utc": "2026-12-31T20:43:25+00:00",
         "additional_source_search_attempts": [
           {
             "started_at_utc": "2026-10-26T19:30:24+00:00",
@@ -49699,6 +49775,25 @@
               "query": "\"Retribution Through Success\"",
               "timespan": "1w",
               "researched_at_utc": "2026-12-22T14:37:42+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
+          },
+          {
+            "started_at_utc": "2026-12-31T20:43:25+00:00",
+            "completed_at_utc": "2026-12-31T20:43:37+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "53035213273",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/53035213273",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"Retribution Through Success\"",
+              "timespan": "1w",
+              "researched_at_utc": "2026-12-31T20:43:25+00:00",
               "research_scope": "GDELT article metadata search only",
               "candidate_count": 0,
               "candidates": [],
@@ -64643,13 +64738,358 @@
         "reuse_rights_status": "unknown_not_inferred",
         "publication_status": "not_published"
       }
+    },
+    "9a-pyUII-Xs": {
+      "video_id": "9a-pyUII-Xs",
+      "title": "2026 Year in Review",
+      "publisher": "The White House",
+      "official_video_url": "https://www.youtube.com/watch?v=9a-pyUII-Xs",
+      "official_channel_url": "https://www.youtube.com/@WhiteHouse/videos",
+      "published_timestamp_unix": null,
+      "upload_date_metadata": null,
+      "duration_seconds": 175,
+      "metadata_discovery": {
+        "started_status": "metadata_discovery_started",
+        "status": "metadata_discovery_completed",
+        "started_at_utc": "2026-12-31T20:42:30+00:00",
+        "completed_at_utc": "2026-12-31T20:42:31+00:00",
+        "source_url": "https://www.youtube.com/@WhiteHouse/videos",
+        "run_id": "53035213273",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/53035213273"
+      },
+      "official_source_page_research": {
+        "status": "completed",
+        "requested_url": "https://www.youtube.com/watch?v=9a-pyUII-Xs",
+        "final_url": "https://www.youtube.com/watch?v=9a-pyUII-Xs",
+        "http_status": 200,
+        "researched_at_utc": "2026-12-31T20:42:31+00:00",
+        "research_scope": "official watch-page HTML metadata only",
+        "page_title": null,
+        "page_description": null,
+        "canonical_url": "undefined"
+      },
+      "event_source_research": {
+        "status": "completed_with_unverified_leads",
+        "started_at_utc": "2026-12-31T20:42:31+00:00",
+        "completed_at_utc": "2026-12-31T20:42:48+00:00",
+        "run_id": "53035213273",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/53035213273",
+        "official_page_research_status": "completed",
+        "additional_source_search": {
+          "status": "completed_with_candidates",
+          "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+          "query": "\"2026 Year in Review\"",
+          "timespan": "1w",
+          "max_records": 10,
+          "researched_at_utc": "2026-12-31T20:42:32+00:00",
+          "research_scope": "GDELT article metadata search only; candidates are unverified leads",
+          "candidate_count": 10,
+          "candidates": [
+            {
+              "title": "Central Valley real estate in 2026 : Downtown housing , shopping center sales - The Business Journal Fresno top commercial and residential real estate stories of 2026",
+              "publisher": "thebusinessjournal.com",
+              "url": "https://thebusinessjournal.com/fresno-real-estate-year-in-review-2026/",
+              "seen_date_utc_metadata": "20261231T201500Z",
+              "language": "English",
+              "source_country": "United States",
+              "event_id": null,
+              "event_date": null,
+              "assignment_status": "unassigned_event_lead",
+              "evidence_status": "article_metadata_only"
+            },
+            {
+              "title": "A parade to remember , 469 Christmas wishes , and 80 years on the ice - DiscoverEstevan . com - Local news , Weather , Sports , Free Classifieds and Business Listings for the Estevan , Saskatchewan",
+              "publisher": "discoverestevan.com",
+              "url": "https://discoverestevan.com/articles/a-parade-to-remember-469-christmas-wishes-and-80-years-on-the-ice",
+              "seen_date_utc_metadata": "20261231T174500Z",
+              "language": "English",
+              "source_country": "Canada",
+              "event_id": null,
+              "event_date": null,
+              "assignment_status": "unassigned_event_lead",
+              "evidence_status": "article_metadata_only"
+            },
+            {
+              "title": "2026 : The year in review ; In this edition , The Desert Trail begins our look at the events that helped shape lives in Twentynine Palms in 2026 . ",
+              "publisher": "hidesertstar.com",
+              "url": "https://www.hidesertstar.com/deserttrail/2026-the-year-in-review-in-this-edition-the-desert-trail-begins-our-look-at/article_06a761ef-1f14-4025-93cb-2013de6a2ce9.html",
+              "seen_date_utc_metadata": "20261231T163000Z",
+              "language": "English",
+              "source_country": "United States",
+              "event_id": null,
+              "event_date": null,
+              "assignment_status": "unassigned_event_lead",
+              "evidence_status": "article_metadata_only"
+            },
+            {
+              "title": "NetNewsLedger - 2026 Year in Review – December : Winter Storms , Indigenous Rights , Public Safety and the Spirit of Giving Close Out the Year",
+              "publisher": "netnewsledger.com",
+              "url": "https://www.netnewsledger.com/2026/12/31/2026-year-in-review-december-winter-storms-indigenous-rights-public-safety-and-the-spirit-of-giving-close-out-the-year/",
+              "seen_date_utc_metadata": "20261231T154500Z",
+              "language": "English",
+              "source_country": "Canada",
+              "event_id": null,
+              "event_date": null,
+              "assignment_status": "unassigned_event_lead",
+              "evidence_status": "article_metadata_only"
+            },
+            {
+              "title": "A first in school history , the return of the Coalers , and 135 beds for Estevan seniors - DiscoverEstevan . com - Local news , Weather , Sports , Free Classifieds and Business Listings for the Estevan , Saskatchewan",
+              "publisher": "discoverestevan.com",
+              "url": "https://discoverestevan.com/articles/a-first-in-school-history-the-return-of-the-coalers-and-135-beds-for-estevan-seniors",
+              "seen_date_utc_metadata": "20261231T133000Z",
+              "language": "English",
+              "source_country": "Canada",
+              "event_id": null,
+              "event_date": null,
+              "assignment_status": "unassigned_event_lead",
+              "evidence_status": "article_metadata_only"
+            },
+            {
+              "title": "KLEM Newscast for Thursday , December 31 , 2026",
+              "publisher": "klem1410.com",
+              "url": "https://klem1410.com/2026/12/31/klem-newscast-for-thursday-december-31-2026/",
+              "seen_date_utc_metadata": "20261231T131500Z",
+              "language": "English",
+              "source_country": "United States",
+              "event_id": null,
+              "event_date": null,
+              "assignment_status": "unassigned_event_lead",
+              "evidence_status": "article_metadata_only"
+            },
+            {
+              "title": "Graeme MacKay bids farewell to 2026",
+              "publisher": "wellandtribune.ca",
+              "url": "https://www.wellandtribune.ca/opinion/editorial-cartoons/graeme-mackay-bids-farewell-to-2026/article_289d0da8-7ca8-59cc-88f4-1e964e0c9ef8.html",
+              "seen_date_utc_metadata": "20261231T034500Z",
+              "language": "English",
+              "source_country": "Canada",
+              "event_id": null,
+              "event_date": null,
+              "assignment_status": "unassigned_event_lead",
+              "evidence_status": "article_metadata_only"
+            },
+            {
+              "title": "What were people searching for in Chicago in 2026 ? ",
+              "publisher": "fox32chicago.com",
+              "url": "https://www.fox32chicago.com/news/what-were-people-searching-chicago-illinois-2026",
+              "seen_date_utc_metadata": "20261231T001500Z",
+              "language": "English",
+              "source_country": "United States",
+              "event_id": null,
+              "event_date": null,
+              "assignment_status": "unassigned_event_lead",
+              "evidence_status": "article_metadata_only"
+            },
+            {
+              "title": "Accra floods : Nana Akomea calls for sanctions against MMDCEs over building in waterways – Ghanamma . com",
+              "publisher": "ghanamma.com",
+              "url": "https://www.ghanamma.com/2026/12/30/accra-floods-nana-akomea-calls-for-sanctions-against-mmdces-over-building-in-waterways-4/",
+              "seen_date_utc_metadata": "20261230T233000Z",
+              "language": "English",
+              "source_country": "Ghana",
+              "event_id": null,
+              "event_date": null,
+              "assignment_status": "unassigned_event_lead",
+              "evidence_status": "article_metadata_only"
+            },
+            {
+              "title": "Accra floods : Nana Akomea calls for sanctions against MMDCEs over building in waterways – Ghanamma . com",
+              "publisher": "ghanamma.com",
+              "url": "https://www.ghanamma.com/2026/12/30/accra-floods-nana-akomea-calls-for-sanctions-against-mmdces-over-building-in-waterways-3/",
+              "seen_date_utc_metadata": "20261230T231500Z",
+              "language": "English",
+              "source_country": "Ghana",
+              "event_id": null,
+              "event_date": null,
+              "assignment_status": "unassigned_event_lead",
+              "evidence_status": "article_metadata_only"
+            }
+          ]
+        },
+        "additional_source_search_started_at_utc": "2026-12-31T20:42:32+00:00",
+        "additional_source_search_attempts": [
+          {
+            "started_at_utc": "2026-12-31T20:42:32+00:00",
+            "completed_at_utc": "2026-12-31T20:42:48+00:00",
+            "status": "completed_with_candidates",
+            "error": null,
+            "run_id": "53035213273",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/53035213273",
+            "result": {
+              "status": "completed_with_candidates",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"2026 Year in Review\"",
+              "timespan": "1w",
+              "max_records": 10,
+              "researched_at_utc": "2026-12-31T20:42:32+00:00",
+              "research_scope": "GDELT article metadata search only; candidates are unverified leads",
+              "candidate_count": 10,
+              "candidates": [
+                {
+                  "title": "Central Valley real estate in 2026 : Downtown housing , shopping center sales - The Business Journal Fresno top commercial and residential real estate stories of 2026",
+                  "publisher": "thebusinessjournal.com",
+                  "url": "https://thebusinessjournal.com/fresno-real-estate-year-in-review-2026/",
+                  "seen_date_utc_metadata": "20261231T201500Z",
+                  "language": "English",
+                  "source_country": "United States",
+                  "event_id": null,
+                  "event_date": null,
+                  "assignment_status": "unassigned_event_lead",
+                  "evidence_status": "article_metadata_only"
+                },
+                {
+                  "title": "A parade to remember , 469 Christmas wishes , and 80 years on the ice - DiscoverEstevan . com - Local news , Weather , Sports , Free Classifieds and Business Listings for the Estevan , Saskatchewan",
+                  "publisher": "discoverestevan.com",
+                  "url": "https://discoverestevan.com/articles/a-parade-to-remember-469-christmas-wishes-and-80-years-on-the-ice",
+                  "seen_date_utc_metadata": "20261231T174500Z",
+                  "language": "English",
+                  "source_country": "Canada",
+                  "event_id": null,
+                  "event_date": null,
+                  "assignment_status": "unassigned_event_lead",
+                  "evidence_status": "article_metadata_only"
+                },
+                {
+                  "title": "2026 : The year in review ; In this edition , The Desert Trail begins our look at the events that helped shape lives in Twentynine Palms in 2026 . ",
+                  "publisher": "hidesertstar.com",
+                  "url": "https://www.hidesertstar.com/deserttrail/2026-the-year-in-review-in-this-edition-the-desert-trail-begins-our-look-at/article_06a761ef-1f14-4025-93cb-2013de6a2ce9.html",
+                  "seen_date_utc_metadata": "20261231T163000Z",
+                  "language": "English",
+                  "source_country": "United States",
+                  "event_id": null,
+                  "event_date": null,
+                  "assignment_status": "unassigned_event_lead",
+                  "evidence_status": "article_metadata_only"
+                },
+                {
+                  "title": "NetNewsLedger - 2026 Year in Review – December : Winter Storms , Indigenous Rights , Public Safety and the Spirit of Giving Close Out the Year",
+                  "publisher": "netnewsledger.com",
+                  "url": "https://www.netnewsledger.com/2026/12/31/2026-year-in-review-december-winter-storms-indigenous-rights-public-safety-and-the-spirit-of-giving-close-out-the-year/",
+                  "seen_date_utc_metadata": "20261231T154500Z",
+                  "language": "English",
+                  "source_country": "Canada",
+                  "event_id": null,
+                  "event_date": null,
+                  "assignment_status": "unassigned_event_lead",
+                  "evidence_status": "article_metadata_only"
+                },
+                {
+                  "title": "A first in school history , the return of the Coalers , and 135 beds for Estevan seniors - DiscoverEstevan . com - Local news , Weather , Sports , Free Classifieds and Business Listings for the Estevan , Saskatchewan",
+                  "publisher": "discoverestevan.com",
+                  "url": "https://discoverestevan.com/articles/a-first-in-school-history-the-return-of-the-coalers-and-135-beds-for-estevan-seniors",
+                  "seen_date_utc_metadata": "20261231T133000Z",
+                  "language": "English",
+                  "source_country": "Canada",
+                  "event_id": null,
+                  "event_date": null,
+                  "assignment_status": "unassigned_event_lead",
+                  "evidence_status": "article_metadata_only"
+                },
+                {
+                  "title": "KLEM Newscast for Thursday , December 31 , 2026",
+                  "publisher": "klem1410.com",
+                  "url": "https://klem1410.com/2026/12/31/klem-newscast-for-thursday-december-31-2026/",
+                  "seen_date_utc_metadata": "20261231T131500Z",
+                  "language": "English",
+                  "source_country": "United States",
+                  "event_id": null,
+                  "event_date": null,
+                  "assignment_status": "unassigned_event_lead",
+                  "evidence_status": "article_metadata_only"
+                },
+                {
+                  "title": "Graeme MacKay bids farewell to 2026",
+                  "publisher": "wellandtribune.ca",
+                  "url": "https://www.wellandtribune.ca/opinion/editorial-cartoons/graeme-mackay-bids-farewell-to-2026/article_289d0da8-7ca8-59cc-88f4-1e964e0c9ef8.html",
+                  "seen_date_utc_metadata": "20261231T034500Z",
+                  "language": "English",
+                  "source_country": "Canada",
+                  "event_id": null,
+                  "event_date": null,
+                  "assignment_status": "unassigned_event_lead",
+                  "evidence_status": "article_metadata_only"
+                },
+                {
+                  "title": "What were people searching for in Chicago in 2026 ? ",
+                  "publisher": "fox32chicago.com",
+                  "url": "https://www.fox32chicago.com/news/what-were-people-searching-chicago-illinois-2026",
+                  "seen_date_utc_metadata": "20261231T001500Z",
+                  "language": "English",
+                  "source_country": "United States",
+                  "event_id": null,
+                  "event_date": null,
+                  "assignment_status": "unassigned_event_lead",
+                  "evidence_status": "article_metadata_only"
+                },
+                {
+                  "title": "Accra floods : Nana Akomea calls for sanctions against MMDCEs over building in waterways – Ghanamma . com",
+                  "publisher": "ghanamma.com",
+                  "url": "https://www.ghanamma.com/2026/12/30/accra-floods-nana-akomea-calls-for-sanctions-against-mmdces-over-building-in-waterways-4/",
+                  "seen_date_utc_metadata": "20261230T233000Z",
+                  "language": "English",
+                  "source_country": "Ghana",
+                  "event_id": null,
+                  "event_date": null,
+                  "assignment_status": "unassigned_event_lead",
+                  "evidence_status": "article_metadata_only"
+                },
+                {
+                  "title": "Accra floods : Nana Akomea calls for sanctions against MMDCEs over building in waterways – Ghanamma . com",
+                  "publisher": "ghanamma.com",
+                  "url": "https://www.ghanamma.com/2026/12/30/accra-floods-nana-akomea-calls-for-sanctions-against-mmdces-over-building-in-waterways-3/",
+                  "seen_date_utc_metadata": "20261230T231500Z",
+                  "language": "English",
+                  "source_country": "Ghana",
+                  "event_id": null,
+                  "event_date": null,
+                  "assignment_status": "unassigned_event_lead",
+                  "evidence_status": "article_metadata_only"
+                }
+              ]
+            }
+          }
+        ],
+        "missing_items": [
+          "any GDELT article-metadata candidates remain unverified leads; independent source pages and candidate footage have not been opened or inspected",
+          "event date, local time/timezone, location, event type, and participants remain unverified; upload timestamps are not event time",
+          "no configured source provides source-specific reuse-rights evidence; rights have not been established or reviewed"
+        ],
+        "event_identity_status": "unassigned_event_lead",
+        "event_identity_evidence_gaps": [
+          "event date",
+          "local event time and timezone or stated day-level precision",
+          "location",
+          "event type/title confirmation",
+          "participant confirmation"
+        ],
+        "reuse_rights_research_status": "not_attempted_no_configured_evidence_source",
+        "reuse_rights_research_blocker": "No configured source provides source-specific reuse-rights evidence; public availability and GDELT article metadata do not establish rights.",
+        "reuse_rights_evidence_urls": []
+      },
+      "media_review_gate": {
+        "status": "not_started_blocked_waiting_for_authorization_and_rights",
+        "blocked_at_utc": "2026-12-31T20:42:31+00:00",
+        "run_id": "53035213273",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/53035213273",
+        "missing_items": [
+          "explicit processing authorization naming video ID 9a-pyUII-Xs",
+          "source-specific reuse-rights evidence and confirmation; the polling request does not grant reuse rights",
+          "verified event identity and same-event/source match",
+          "direct frame/audio inspection on an authorized GitHub-hosted runner"
+        ],
+        "media_inspection_status": "blocked_not_attempted",
+        "authorization_status": "not_provided_for_this_video",
+        "reuse_rights_status": "unknown_not_inferred",
+        "publication_status": "not_published"
+      }
     }
   },
   "last_run": {
-    "run_id": "52974976544",
-    "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/52974976544",
-    "started_at_utc": "2026-12-31T13:41:29+00:00",
-    "completed_at_utc": "2026-12-31T13:42:30+00:00",
+    "run_id": "53035213273",
+    "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/53035213273",
+    "started_at_utc": "2026-12-31T20:42:30+00:00",
+    "completed_at_utc": "2026-12-31T20:43:49+00:00",
     "status": "success"
   }
 }
