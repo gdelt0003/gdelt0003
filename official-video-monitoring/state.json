@@ -11149,22 +11149,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-10-16T12:58:46+00:00",
-        "completed_at_utc": "2026-12-22T20:34:47+00:00",
-        "run_id": "51162870662",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/51162870662",
+        "completed_at_utc": "2027-01-01T08:56:28+00:00",
+        "run_id": "53115982962",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/53115982962",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"President Donald J. Trump Announces Medicare Improvement Fund Payments for Seniors\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-12-22T20:34:34+00:00",
+          "researched_at_utc": "2027-01-01T08:56:17+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
           "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
         },
-        "additional_source_search_started_at_utc": "2026-12-22T20:34:34+00:00",
+        "additional_source_search_started_at_utc": "2027-01-01T08:56:17+00:00",
         "missing_items": [
           "successful GDELT additional-source metadata search",
           "any GDELT article-metadata candidates remain unverified leads; independent source pages and candidate footage have not been opened or inspected",
@@ -11562,6 +11562,25 @@
               "candidates": [],
               "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
             }
+          },
+          {
+            "started_at_utc": "2027-01-01T08:56:17+00:00",
+            "completed_at_utc": "2027-01-01T08:56:28+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "53115982962",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/53115982962",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Donald J. Trump Announces Medicare Improvement Fund Payments for Seniors\"",
+              "timespan": "1w",
+              "researched_at_utc": "2027-01-01T08:56:17+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
           }
         ]
       },
@@ -11614,22 +11633,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-10-16T12:58:46+00:00",
-        "completed_at_utc": "2026-12-23T00:44:00+00:00",
-        "run_id": "51211074358",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/51211074358",
+        "completed_at_utc": "2027-01-01T08:56:57+00:00",
+        "run_id": "53115982962",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/53115982962",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"Behind the scenes of President Trump's TIME Magazine Cover\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-12-23T00:43:48+00:00",
+          "researched_at_utc": "2027-01-01T08:56:40+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
-          "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+          "error": "GDELT metadata response must contain an articles list."
         },
-        "additional_source_search_started_at_utc": "2026-12-23T00:43:48+00:00",
+        "additional_source_search_started_at_utc": "2027-01-01T08:56:40+00:00",
         "missing_items": [
           "successful GDELT additional-source metadata search",
           "any GDELT article-metadata candidates remain unverified leads; independent source pages and candidate footage have not been opened or inspected",
@@ -12027,6 +12046,25 @@
               "candidates": [],
               "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
             }
+          },
+          {
+            "started_at_utc": "2027-01-01T08:56:40+00:00",
+            "completed_at_utc": "2027-01-01T08:56:57+00:00",
+            "status": "failed",
+            "error": "GDELT metadata response must contain an articles list.",
+            "run_id": "53115982962",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/53115982962",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"Behind the scenes of President Trump's TIME Magazine Cover\"",
+              "timespan": "1w",
+              "researched_at_utc": "2027-01-01T08:56:40+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT metadata response must contain an articles list."
+            }
           }
         ]
       },
@@ -12079,22 +12117,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-10-16T12:58:47+00:00",
-        "completed_at_utc": "2026-12-23T00:44:24+00:00",
-        "run_id": "51211074358",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/51211074358",
+        "completed_at_utc": "2027-01-01T08:57:20+00:00",
+        "run_id": "53115982962",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/53115982962",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"President Trump Gaggles with Press Upon Departure from the White House, Oct. 2, 2026\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-12-23T00:44:13+00:00",
+          "researched_at_utc": "2027-01-01T08:57:08+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
           "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
         },
-        "additional_source_search_started_at_utc": "2026-12-23T00:44:13+00:00",
+        "additional_source_search_started_at_utc": "2027-01-01T08:57:08+00:00",
         "missing_items": [
           "successful GDELT additional-source metadata search",
           "any GDELT article-metadata candidates remain unverified leads; independent source pages and candidate footage have not been opened or inspected",
@@ -12487,6 +12525,25 @@
               "query": "\"President Trump Gaggles with Press Upon Departure from the White House, Oct. 2, 2026\"",
               "timespan": "1w",
               "researched_at_utc": "2026-12-23T00:44:13+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
+          },
+          {
+            "started_at_utc": "2027-01-01T08:57:08+00:00",
+            "completed_at_utc": "2027-01-01T08:57:20+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "53115982962",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/53115982962",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump Gaggles with Press Upon Departure from the White House, Oct. 2, 2026\"",
+              "timespan": "1w",
+              "researched_at_utc": "2027-01-01T08:57:08+00:00",
               "research_scope": "GDELT article metadata search only",
               "candidate_count": 0,
               "candidates": [],
@@ -49906,22 +49963,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-10-26T23:18:01+00:00",
-        "completed_at_utc": "2026-12-23T00:44:13+00:00",
-        "run_id": "51211074358",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/51211074358",
+        "completed_at_utc": "2027-01-01T08:57:08+00:00",
+        "run_id": "53115982962",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/53115982962",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"President Trump Gaggles with Press at Joint Base Andrews, Oct. 26, 2026\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-12-23T00:44:00+00:00",
+          "researched_at_utc": "2027-01-01T08:56:57+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
           "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
         },
-        "additional_source_search_started_at_utc": "2026-12-23T00:44:00+00:00",
+        "additional_source_search_started_at_utc": "2027-01-01T08:56:57+00:00",
         "additional_source_search_attempts": [
           {
             "started_at_utc": "2026-10-26T23:18:02+00:00",
@@ -50069,6 +50126,25 @@
               "query": "\"President Trump Gaggles with Press at Joint Base Andrews, Oct. 26, 2026\"",
               "timespan": "1w",
               "researched_at_utc": "2026-12-23T00:44:00+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
+          },
+          {
+            "started_at_utc": "2027-01-01T08:56:57+00:00",
+            "completed_at_utc": "2027-01-01T08:57:08+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests",
+            "run_id": "53115982962",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/53115982962",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"President Trump Gaggles with Press at Joint Base Andrews, Oct. 26, 2026\"",
+              "timespan": "1w",
+              "researched_at_utc": "2027-01-01T08:56:57+00:00",
               "research_scope": "GDELT article metadata search only",
               "candidate_count": 0,
               "candidates": [],
@@ -63936,22 +64012,22 @@
       "event_source_research": {
         "status": "completed_with_search_failure",
         "started_at_utc": "2026-12-23T00:43:36+00:00",
-        "completed_at_utc": "2026-12-23T00:43:48+00:00",
-        "run_id": "51211074358",
-        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/51211074358",
+        "completed_at_utc": "2027-01-01T08:56:40+00:00",
+        "run_id": "53115982962",
+        "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/53115982962",
         "official_page_research_status": "completed",
         "additional_source_search": {
           "status": "failed",
           "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "query": "\"Gruesome Violence & Rampant Criminality Continue to Plague Democrat-Run Cities\"",
           "timespan": "1w",
-          "researched_at_utc": "2026-12-23T00:43:36+00:00",
+          "researched_at_utc": "2027-01-01T08:56:28+00:00",
           "research_scope": "GDELT article metadata search only",
           "candidate_count": 0,
           "candidates": [],
-          "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+          "error": "GDELT article metadata request failed: Expecting value: line 1 column 1 (char 0)"
         },
-        "additional_source_search_started_at_utc": "2026-12-23T00:43:36+00:00",
+        "additional_source_search_started_at_utc": "2027-01-01T08:56:28+00:00",
         "additional_source_search_attempts": [
           {
             "started_at_utc": "2026-12-23T00:43:36+00:00",
@@ -63970,6 +64046,25 @@
               "candidate_count": 0,
               "candidates": [],
               "error": "GDELT article metadata request failed: HTTP 429 Too Many Requests"
+            }
+          },
+          {
+            "started_at_utc": "2027-01-01T08:56:28+00:00",
+            "completed_at_utc": "2027-01-01T08:56:40+00:00",
+            "status": "failed",
+            "error": "GDELT article metadata request failed: Expecting value: line 1 column 1 (char 0)",
+            "run_id": "53115982962",
+            "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/53115982962",
+            "result": {
+              "status": "failed",
+              "api_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+              "query": "\"Gruesome Violence & Rampant Criminality Continue to Plague Democrat-Run Cities\"",
+              "timespan": "1w",
+              "researched_at_utc": "2027-01-01T08:56:28+00:00",
+              "research_scope": "GDELT article metadata search only",
+              "candidate_count": 0,
+              "candidates": [],
+              "error": "GDELT article metadata request failed: Expecting value: line 1 column 1 (char 0)"
             }
           }
         ],
@@ -65181,10 +65276,10 @@
     }
   },
   "last_run": {
-    "run_id": "53070783929",
-    "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/53070783929",
-    "started_at_utc": "2027-01-01T01:42:03+00:00",
-    "completed_at_utc": "2027-01-01T01:43:06+00:00",
+    "run_id": "53115982962",
+    "run_url": "https://github.com/gdelt0003/gdelt0003/actions/runs/53115982962",
+    "started_at_utc": "2027-01-01T08:56:15+00:00",
+    "completed_at_utc": "2027-01-01T08:57:20+00:00",
     "status": "success"
   }
 }
